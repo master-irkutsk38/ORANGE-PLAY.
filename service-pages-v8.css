@@ -1,0 +1,4068 @@
+/* Shared service-page styling.
+   Scoped to .plumbing-page for the first rollout; other service pages are unaffected. */
+
+.plumbing-page {
+  --service-blue: #0a3470;
+  --service-blue-deep: #062754;
+  --service-blue-mid: #0e4b98;
+  --service-orange: #f27b27;
+  --service-ink: #122a45;
+  --service-muted: #627186;
+  --service-line: #dce7f3;
+  --service-surface: #f4f8fd;
+  background: #f6f8fb;
+  color: var(--service-ink);
+}
+
+.plumbing-page .breadcrumbs {
+  margin-bottom: 18px;
+}
+
+/* Hero */
+.plumbing-page .plumbing-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.06fr) minmax(360px, .94fr);
+  min-height: 390px;
+  margin: 18px 0 36px;
+  overflow: hidden;
+  border-radius: 26px;
+  background: var(--service-blue-deep);
+  box-shadow: 0 18px 42px rgba(11, 42, 84, .14);
+}
+
+.plumbing-page .plumbing-hero__copy {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(26px, 3.4vw, 46px);
+  color: #fff;
+  background:
+    radial-gradient(440px 260px at 0% 100%, rgba(12, 108, 204, .30), transparent 70%),
+    linear-gradient(125deg, #062957 0%, #0b3e84 100%);
+}
+
+.plumbing-page .plumbing-hero__eyebrow {
+  margin: 0 0 12px;
+  color: #b7d4f5;
+  font-size: .72rem;
+  font-weight: 800;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+}
+
+.plumbing-page .plumbing-hero h1 {
+  max-width: 700px;
+  margin: 0;
+  color: #fff;
+  font-family: "Unbounded", "Manrope", sans-serif;
+  font-size: clamp(2rem, 3.35vw, 3.05rem);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -.045em;
+  text-wrap: balance;
+}
+
+.plumbing-page .plumbing-hero__tagline {
+  margin: 12px 0 10px;
+  color: #ff9a42;
+  font-size: clamp(1.15rem, 2vw, 1.65rem);
+  font-weight: 800;
+  line-height: 1.22;
+}
+
+.plumbing-page .plumbing-hero__description {
+  max-width: 650px;
+  margin: 0;
+  color: rgba(255,255,255,.91);
+  font-size: .98rem;
+  line-height: 1.62;
+}
+
+.plumbing-page .plumbing-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 23px;
+}
+
+.plumbing-page .plumbing-button {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 12px 19px;
+  border: 1px solid transparent;
+  border-radius: 13px;
+  font: inherit;
+  font-size: .92rem;
+  font-weight: 800;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+  transition: transform .18s ease, box-shadow .18s ease, background-color .18s ease;
+}
+
+.plumbing-page .plumbing-button:hover {
+  transform: translateY(-2px);
+}
+
+.plumbing-page .plumbing-button--primary {
+  color: #fff;
+  background: linear-gradient(135deg, #ff8a24, #ed681c);
+  box-shadow: 0 8px 20px rgba(236, 104, 28, .24);
+}
+
+.plumbing-page .plumbing-button--light {
+  color: var(--service-blue-deep);
+  background: #fff;
+  border-color: rgba(255,255,255,.6);
+}
+
+.plumbing-page .plumbing-button--outline {
+  color: var(--service-blue);
+  background: #fff;
+  border-color: #b7cde5;
+}
+
+.plumbing-page .plumbing-hero__benefits {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.plumbing-page .plumbing-hero__benefits li {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 9px;
+  padding-right: 9px;
+  border-right: 1px solid rgba(255,255,255,.25);
+  color: #f2f7ff;
+  font-size: .75rem;
+  font-weight: 700;
+  line-height: 1.27;
+}
+
+.plumbing-page .plumbing-hero__benefits li:last-child {
+  padding-right: 0;
+  border-right: 0;
+}
+
+.plumbing-page .plumbing-hero__benefits .ui-icon {
+  flex: 0 0 auto;
+  color: #ff9a42;
+  font-size: 1.45rem;
+}
+
+.plumbing-page .plumbing-hero__visual {
+  position: relative;
+  min-width: 0;
+  min-height: 390px;
+  overflow: hidden;
+  background: #dbe5ed;
+}
+
+.plumbing-page .plumbing-hero__visual::before {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 18%;
+  background: linear-gradient(90deg, rgba(7,48,103,.42), transparent);
+  content: "";
+  pointer-events: none;
+}
+
+.plumbing-page .plumbing-hero__visual img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 390px;
+  object-fit: cover;
+  object-position: 54% center;
+}
+
+/* Photo catalog */
+.plumbing-page .plumbing-catalog {
+  margin: 0 0 42px;
+  padding: 2px 0 0;
+  scroll-margin-top: 120px;
+}
+
+.plumbing-page .plumbing-section-heading {
+  max-width: 800px;
+  margin: 0 auto 22px;
+  text-align: center;
+}
+
+.plumbing-page .plumbing-section-heading__eyebrow {
+  margin: 0 0 7px;
+  color: #2b75c4;
+  font-size: .72rem;
+  font-weight: 800;
+  letter-spacing: .14em;
+}
+
+.plumbing-page .plumbing-section-heading h2 {
+  margin: 0;
+  color: #102d52;
+  font-family: "Unbounded", "Manrope", sans-serif;
+  font-size: clamp(1.5rem, 2.4vw, 2.15rem);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -.035em;
+  text-wrap: balance;
+}
+
+.plumbing-page .plumbing-section-heading h2::after {
+  display: block;
+  width: 62px;
+  height: 4px;
+  margin: 12px auto 0;
+  border-radius: 99px;
+  background: #2583dc;
+  content: "";
+}
+
+.plumbing-page .plumbing-section-heading > p:last-child {
+  margin: 10px 0 0;
+  color: var(--service-muted);
+  font-size: .94rem;
+  line-height: 1.5;
+}
+
+.plumbing-page .plumbing-card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.plumbing-page .plumbing-service-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #d9e5f1;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 9px 24px rgba(11, 43, 82, .09);
+  color: inherit;
+  text-decoration: none;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.plumbing-page .plumbing-service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 30px rgba(11, 43, 82, .16);
+}
+
+.plumbing-page .plumbing-service-card > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3.35 / 1;
+  object-fit: cover;
+  object-position: center;
+  background: #e5edf5;
+}
+
+.plumbing-page .plumbing-service-card__body {
+  display: flex;
+  min-height: 78px;
+  align-items: center;
+  gap: 11px;
+  padding: 12px 13px;
+  color: #fff;
+  background: linear-gradient(112deg, #082c5e, #0d438c);
+}
+
+.plumbing-page .plumbing-service-card__icon {
+  display: inline-flex;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255,255,255,.55);
+  border-radius: 11px;
+  color: #fff;
+  font-size: 1.35rem;
+}
+
+.plumbing-page .plumbing-service-card__text {
+  display: flex;
+  min-width: 0;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.plumbing-page .plumbing-service-card__text strong {
+  color: #fff;
+  font-size: .98rem;
+  font-weight: 800;
+  line-height: 1.24;
+}
+
+.plumbing-page .plumbing-service-card__text small {
+  color: rgba(255,255,255,.83);
+  font-size: .78rem;
+  line-height: 1.35;
+}
+
+.plumbing-page .plumbing-service-card__arrow {
+  display: inline-flex;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: var(--service-blue);
+  background: #fff;
+  font-size: 1.1rem;
+}
+
+.plumbing-page .plumbing-catalog-note {
+  margin: 13px 0 0;
+  color: #7a8796;
+  font-size: .75rem;
+  line-height: 1.45;
+  text-align: center;
+}
+
+/* Price block */
+.plumbing-page .plumbing-pricing {
+  margin: 34px 0;
+  padding: clamp(20px, 3vw, 34px);
+  border: 1px solid #dbe7f3;
+  border-radius: 24px;
+  background: linear-gradient(145deg, #f8fbff, #edf5fd);
+  box-shadow: 0 10px 28px rgba(17, 58, 103, .06);
+}
+
+.plumbing-page .plumbing-pricing .section-title {
+  color: #102d52;
+}
+
+.plumbing-page .plumbing-pricing .table-wrap {
+  overflow: hidden;
+  border: 1px solid #d7e4f1;
+  border-radius: 16px;
+  background: #fff;
+}
+
+.plumbing-page .plumbing-pricing table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.plumbing-page .plumbing-pricing th {
+  padding: 14px 18px;
+  color: #fff;
+  background: #0a3979;
+  font-size: .88rem;
+  text-align: left;
+}
+
+.plumbing-page .plumbing-pricing td {
+  padding: 12px 18px;
+  border-bottom: 1px solid #e8eef5;
+  color: #263d56;
+  font-size: .9rem;
+  line-height: 1.4;
+}
+
+.plumbing-page .plumbing-pricing tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.plumbing-page .plumbing-pricing tbody tr:nth-child(even) {
+  background: #f7faff;
+}
+
+.plumbing-page .plumbing-pricing td:last-child {
+  color: #0d4c96;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.plumbing-page .plumbing-price-cta {
+  display: flex;
+  justify-content: center;
+  margin-top: 22px;
+}
+
+/* Explanatory and typical-situation sections */
+.plumbing-page .plumbing-content-section {
+  margin: 38px 0;
+}
+
+.plumbing-page .plumbing-reason-copy {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: clamp(20px, 3vw, 34px);
+  border: 1px solid #dce7f2;
+  border-radius: 22px;
+  background: #fff;
+}
+
+.plumbing-page .plumbing-reason-text,
+.plumbing-page .plumbing-guidance-copy {
+  color: #526276;
+  font-size: .98rem;
+  line-height: 1.75;
+}
+
+.plumbing-page .plumbing-reason-text {
+  margin: 14px 0 0;
+}
+
+.plumbing-page .plumbing-inline-link {
+  color: #176bc0;
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.plumbing-page .plumbing-case-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 22px;
+}
+
+.plumbing-page .plumbing-case-card {
+  display: flex;
+  min-width: 0;
+  border: 1px solid #dce7f2;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 8px 22px rgba(12, 47, 86, .07);
+}
+
+.plumbing-page .plumbing-case-card__body {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 21px;
+}
+
+.plumbing-page .plumbing-case-card h3 {
+  margin: 0 0 12px;
+  color: #103c72;
+  font-size: 1.02rem;
+  line-height: 1.35;
+}
+
+.plumbing-page .plumbing-case-card .card-list {
+  margin: 0 0 14px;
+  padding-left: 18px;
+  color: #5d6b7b;
+  font-size: .86rem;
+  line-height: 1.55;
+}
+
+.plumbing-page .plumbing-case-card .card-list li + li {
+  margin-top: 8px;
+}
+
+.plumbing-page .plumbing-case-card .card-price {
+  display: inline-block;
+  margin-top: auto;
+  padding: 7px 10px;
+  border: 1px solid #d2e3f5;
+  border-radius: 9px;
+  color: #0c4c96;
+  background: #edf5fd;
+  font-weight: 800;
+}
+
+.plumbing-page .plumbing-case-action {
+  width: 100%;
+  margin-top: 13px;
+}
+
+/* Guidance */
+.plumbing-page .plumbing-guidance-copy {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: clamp(20px, 3vw, 30px);
+  border: 1px solid #dce7f2;
+  border-radius: 20px;
+  background: #f0f6fc;
+}
+
+.plumbing-page .plumbing-guidance-copy p {
+  margin: 0 0 12px;
+}
+
+.plumbing-page .plumbing-guidance-copy p:last-child {
+  margin: 12px 0 0;
+}
+
+.plumbing-page .plumbing-guidance-copy .card-list {
+  margin: 0;
+  padding-left: 22px;
+}
+
+/* Lead form: retain existing form and endpoint, apply the new page palette. */
+.plumbing-page .cta {
+  border: 1px solid rgba(255,255,255,.1);
+  border-radius: 26px;
+  background: linear-gradient(120deg, #082b5b, #10488d);
+  box-shadow: 0 18px 38px rgba(7, 42, 86, .14);
+}
+
+.plumbing-page .cta h2,
+.plumbing-page .cta p,
+.plumbing-page .cta .cta-list {
+  color: #fff;
+}
+
+.plumbing-page .cta .form-card {
+  border: 1px solid #dce7f2;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(0,0,0,.12);
+}
+
+.plumbing-page .form-card .note {
+  color: #67778a;
+}
+
+.plumbing-page .form-card .note a {
+  color: #176bc0;
+}
+
+.plumbing-page .plumbing-order-success {
+  display: none;
+  margin-top: 16px;
+  color: #126d48;
+  font-weight: 800;
+  text-align: center;
+}
+
+.plumbing-page .metrika-pixel {
+  position: absolute !important;
+  top: auto !important;
+  left: -9999px !important;
+  width: 1px !important;
+  height: 1px !important;
+}
+
+/* Tablet */
+@media (max-width: 1020px) {
+  .plumbing-page .plumbing-hero {
+    grid-template-columns: minmax(0, 1fr) minmax(300px, .82fr);
+  }
+
+  .plumbing-page .plumbing-hero__copy {
+    padding: 28px 25px;
+  }
+
+  .plumbing-page .plumbing-hero__benefits {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 12px;
+  }
+
+  .plumbing-page .plumbing-hero__benefits li:nth-child(2) {
+    border-right: 0;
+  }
+
+  .plumbing-page .plumbing-card-grid,
+  .plumbing-page .plumbing-case-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile */
+@media (max-width: 700px) {
+  .plumbing-page .breadcrumbs {
+    margin-top: 12px;
+    margin-bottom: 12px;
+    font-size: .78rem;
+  }
+
+  .plumbing-page .plumbing-hero {
+    display: flex;
+    flex-direction: column;
+    margin: 12px 0 26px;
+    border-radius: 20px;
+  }
+
+  .plumbing-page .plumbing-hero__copy {
+    padding: 25px 22px 22px;
+  }
+
+  .plumbing-page .plumbing-hero__eyebrow {
+    margin-bottom: 9px;
+    font-size: .66rem;
+  }
+
+  .plumbing-page .plumbing-hero h1 {
+    font-size: clamp(1.7rem, 7vw, 2.2rem);
+    line-height: 1.15;
+  }
+
+  .plumbing-page .plumbing-hero__tagline {
+    margin-top: 10px;
+    font-size: 1.18rem;
+  }
+
+  .plumbing-page .plumbing-hero__description {
+    font-size: .9rem;
+    line-height: 1.55;
+  }
+
+  .plumbing-page .plumbing-hero__actions {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 9px;
+    margin-top: 18px;
+  }
+
+  .plumbing-page .plumbing-button {
+    width: 100%;
+    min-height: 46px;
+  }
+
+  .plumbing-page .plumbing-hero__benefits {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 11px 8px;
+    margin-top: 19px;
+  }
+
+  .plumbing-page .plumbing-hero__benefits li {
+    padding: 0 5px 0 0;
+    border-right: 0;
+    font-size: .74rem;
+  }
+
+  .plumbing-page .plumbing-hero__visual {
+    min-height: 0;
+    height: auto;
+    margin: 0;
+  }
+
+  .plumbing-page .plumbing-hero__visual::before {
+    display: none;
+  }
+
+  .plumbing-page .plumbing-hero__visual img {
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    object-position: center 42%;
+  }
+
+  .plumbing-page .plumbing-catalog {
+    margin-bottom: 28px;
+    scroll-margin-top: 92px;
+  }
+
+  .plumbing-page .plumbing-section-heading {
+    margin-bottom: 17px;
+    padding: 0 7px;
+  }
+
+  .plumbing-page .plumbing-section-heading h2 {
+    font-size: 1.38rem;
+    line-height: 1.25;
+  }
+
+  .plumbing-page .plumbing-section-heading > p:last-child {
+    font-size: .85rem;
+  }
+
+  .plumbing-page .plumbing-card-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .plumbing-page .plumbing-service-card {
+    border-radius: 17px;
+  }
+
+  .plumbing-page .plumbing-service-card > img {
+    aspect-ratio: 3.45 / 1;
+  }
+
+  .plumbing-page .plumbing-service-card__body {
+    min-height: 72px;
+    padding: 10px 12px;
+  }
+
+  .plumbing-page .plumbing-service-card__text strong {
+    font-size: .94rem;
+  }
+
+  .plumbing-page .plumbing-service-card__text small {
+    font-size: .75rem;
+  }
+
+  .plumbing-page .plumbing-pricing {
+    margin: 24px 0;
+    padding: 17px 13px;
+    border-radius: 19px;
+  }
+
+  .plumbing-page .plumbing-pricing .table-wrap {
+    overflow: visible;
+    border: 0;
+    background: transparent;
+  }
+
+  .plumbing-page .plumbing-pricing table,
+  .plumbing-page .plumbing-pricing tbody {
+    display: block;
+    width: 100%;
+  }
+
+  .plumbing-page .plumbing-pricing thead {
+    display: none;
+  }
+
+  .plumbing-page .plumbing-pricing tr {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 10px;
+    margin: 0 0 8px;
+    padding: 11px 12px;
+    border: 1px solid #dce7f2;
+    border-radius: 12px;
+    background: #fff !important;
+  }
+
+  .plumbing-page .plumbing-pricing td {
+    display: block;
+    padding: 0;
+    border: 0;
+    font-size: .82rem;
+  }
+
+  .plumbing-page .plumbing-pricing td:first-child {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .plumbing-page .plumbing-pricing td:last-child {
+    padding: 6px 8px;
+    border-radius: 8px;
+    background: #edf5fd;
+    font-size: .78rem;
+    text-align: right;
+  }
+
+  .plumbing-page .plumbing-case-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .plumbing-page .plumbing-case-card__body {
+    padding: 17px;
+  }
+
+  .plumbing-page .plumbing-content-section {
+    margin: 26px 0;
+  }
+
+  .plumbing-page .plumbing-reason-copy,
+  .plumbing-page .plumbing-guidance-copy {
+    padding: 18px;
+    border-radius: 17px;
+    font-size: .9rem;
+  }
+
+  .plumbing-page .cta {
+    padding: 22px 17px;
+    border-radius: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .plumbing-page .plumbing-button,
+  .plumbing-page .plumbing-service-card {
+    transition: none;
+  }
+}
+
+/* Plumbing page: blue lead form and footer to match the hero/catalog theme.
+   These overrides are scoped to this page and do not recolor the rest of the site. */
+.plumbing-page section.cta {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(330px, .82fr);
+  align-items: center;
+  gap: clamp(24px, 4vw, 52px);
+  margin: 44px 0 56px;
+  padding: clamp(26px, 4vw, 48px);
+  border: 1px solid rgba(255,255,255,.16) !important;
+  border-radius: 28px;
+  color: #fff !important;
+  background: linear-gradient(118deg, #062957 0%, #0b4a9b 58%, #073875 100%) !important;
+  box-shadow: 0 20px 46px rgba(5, 43, 91, .18);
+}
+
+.plumbing-page section.cta > div:first-child {
+  min-width: 0;
+  align-self: center;
+}
+
+.plumbing-page section.cta h2 {
+  max-width: 650px;
+  margin: 0 0 14px;
+  color: #fff !important;
+  font-family: "Unbounded", "Manrope", sans-serif;
+  font-size: clamp(1.55rem, 2.45vw, 2.25rem);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -.035em;
+}
+
+.plumbing-page section.cta > div:first-child > p {
+  max-width: 650px;
+  margin: 0 0 22px;
+  color: #ffad46 !important;
+  font-size: clamp(1rem, 1.45vw, 1.2rem);
+  font-weight: 800;
+  line-height: 1.55;
+}
+
+.plumbing-page section.cta .cta-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.plumbing-page section.cta .cta-list li {
+  display: flex;
+  min-width: 0;
+  align-items: flex-start;
+  gap: 9px;
+  color: #f5f8ff !important;
+  font-size: .86rem;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+.plumbing-page section.cta .cta-list .ui-icon {
+  flex: 0 0 auto;
+  margin-top: 1px;
+  color: #ff9a32 !important;
+  font-size: 1.25rem;
+}
+
+.plumbing-page section.cta .form-card {
+  width: 100%;
+  max-width: 510px;
+  justify-self: end;
+  padding: clamp(20px, 2.5vw, 30px);
+  border: 1px solid #dfe8f3 !important;
+  border-radius: 22px;
+  color: #17314f !important;
+  background: #fff !important;
+  box-shadow: 0 14px 36px rgba(0, 15, 40, .18);
+}
+
+.plumbing-page section.cta .form-card h3 {
+  margin: 0 0 18px;
+  color: #102f59 !important;
+  font-size: 1.25rem;
+  font-weight: 800;
+}
+
+.plumbing-page section.cta .form-card label,
+.plumbing-page section.cta .form-card .consent {
+  color: #314760 !important;
+}
+
+.plumbing-page section.cta .form-card input[type="text"],
+.plumbing-page section.cta .form-card input[type="tel"] {
+  width: 100%;
+  min-height: 46px;
+  border: 1px solid #d7e1ed !important;
+  border-radius: 10px;
+  color: #1d344e !important;
+  background: #fbfdff !important;
+  box-shadow: inset 0 1px 2px rgba(14, 43, 75, .04);
+}
+
+.plumbing-page section.cta .form-card input:focus {
+  border-color: #3987d6 !important;
+  outline: 3px solid rgba(45, 132, 218, .14);
+}
+
+.plumbing-page section.cta .form-card .consent a,
+.plumbing-page section.cta .form-card .note a {
+  color: #176bc0 !important;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.plumbing-page section.cta .form-card .btn-accent,
+.plumbing-page section.cta .form-card .submit {
+  width: 100%;
+  min-height: 48px;
+  border: 0 !important;
+  border-radius: 12px;
+  color: #fff !important;
+  background: linear-gradient(135deg, #ff8a24, #ed681c) !important;
+  box-shadow: 0 8px 18px rgba(236, 104, 28, .22);
+}
+
+.plumbing-page section.cta .form-card .note {
+  color: #718096 !important;
+}
+
+/* Deep-blue footer: only the plumbing page gets this palette. */
+.plumbing-page footer.site-footer {
+  border-top: 1px solid rgba(255,255,255,.12);
+  border-radius: 24px 24px 0 0;
+  color: #eaf2fc !important;
+  background: linear-gradient(125deg, #062957 0%, #0a3f82 58%, #062b5b 100%) !important;
+  box-shadow: 0 -12px 34px rgba(7, 42, 86, .08);
+}
+
+.plumbing-page footer.site-footer .footer-brand,
+.plumbing-page footer.site-footer .footer-brand > span:last-child,
+.plumbing-page footer.site-footer .footer-brand .footer-mark {
+  color: #fff !important;
+}
+
+.plumbing-page footer.site-footer .footer-mark {
+  background: #1263b7 !important;
+}
+
+.plumbing-page footer.site-footer .footer-about p,
+.plumbing-page footer.site-footer .footer-hours,
+.plumbing-page footer.site-footer .footer-copy,
+.plumbing-page footer.site-footer .footer-legal,
+.plumbing-page footer.site-footer .footer-legal span {
+  color: rgba(235, 243, 253, .78) !important;
+}
+
+.plumbing-page footer.site-footer .footer-col h2 {
+  color: #fff !important;
+}
+
+.plumbing-page footer.site-footer .footer-col a,
+.plumbing-page footer.site-footer .footer-contact a {
+  color: rgba(244, 248, 255, .9) !important;
+}
+
+.plumbing-page footer.site-footer .footer-col a:hover,
+.plumbing-page footer.site-footer .footer-contact a:hover,
+.plumbing-page footer.site-footer .footer-review-link {
+  color: #ffad46 !important;
+}
+
+.plumbing-page footer.site-footer .footer-contact .ui-icon {
+  color: #ff9a32 !important;
+}
+
+.plumbing-page footer.site-footer .footer-bottom {
+  border-top: 1px solid rgba(255,255,255,.18);
+}
+
+.plumbing-page footer.site-footer .footer-legal a {
+  color: #c9e0fa !important;
+}
+
+@media (max-width: 900px) {
+  .plumbing-page section.cta {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .plumbing-page section.cta .form-card {
+    max-width: 620px;
+    justify-self: stretch;
+  }
+}
+
+@media (max-width: 700px) {
+  .plumbing-page section.cta {
+    gap: 20px;
+    margin: 30px 0 38px;
+    padding: 23px 17px;
+    border-radius: 20px;
+  }
+
+  .plumbing-page section.cta h2 {
+    font-size: 1.45rem;
+  }
+
+  .plumbing-page section.cta .cta-list {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .plumbing-page section.cta .form-card {
+    padding: 19px 16px;
+    border-radius: 17px;
+  }
+
+  .plumbing-page footer.site-footer {
+    border-radius: 18px 18px 0 0;
+  }
+}
+
+/* Header polish for the plumbing page: brand-blue navigation, orange call button,
+   blue messenger marks and an animated green availability pill. Scoped to this page. */
+.plumbing-page .plumbing-hero h1,
+.plumbing-page .plumbing-hero h1 * {
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+  background: none !important;
+  text-shadow: 0 2px 10px rgba(0, 20, 52, .18);
+}
+
+.plumbing-page .site-header .brand-logo {
+  color: #fff !important;
+  background: linear-gradient(145deg, #1478df 0%, #07428f 100%) !important;
+  box-shadow: 0 7px 16px rgba(8, 77, 157, .2);
+}
+
+.plumbing-page .site-header .brand-logo span {
+  color: #ff9a32 !important;
+  -webkit-text-fill-color: #ff9a32 !important;
+}
+
+.plumbing-page .site-header .header-promise {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 36px;
+  padding: 7px 14px;
+  border: 1px solid #c8ecd6;
+  border-radius: 999px;
+  color: #176b43 !important;
+  background: #eaf9f0 !important;
+  box-shadow: 0 4px 12px rgba(22, 126, 73, .08);
+  animation: plumbing-promise-glow 2.6s ease-in-out infinite;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.plumbing-page .site-header .header-promise .status-dot {
+  position: relative;
+  width: 9px;
+  height: 9px;
+  flex: 0 0 9px;
+  border-radius: 50%;
+  background: #20b66a !important;
+  box-shadow: 0 0 0 3px rgba(32, 182, 106, .14);
+  animation: plumbing-status-pulse 1.8s ease-in-out infinite;
+}
+
+.plumbing-page .site-header .header-promise > i {
+  display: inline-block;
+  width: 4px;
+  height: 4px;
+  flex: 0 0 4px;
+  margin: 0 1px;
+  border-radius: 50%;
+  background: #48a875 !important;
+  opacity: .8;
+}
+
+@keyframes plumbing-promise-glow {
+  0%, 100% { border-color: #c8ecd6; box-shadow: 0 4px 12px rgba(22, 126, 73, .08); }
+  50% { border-color: #9bdcb5; box-shadow: 0 0 0 4px rgba(32, 182, 106, .08), 0 7px 18px rgba(22, 126, 73, .13); }
+}
+
+@keyframes plumbing-status-pulse {
+  0%, 100% { box-shadow: 0 0 0 3px rgba(32, 182, 106, .14), 0 0 0 0 rgba(32, 182, 106, 0); }
+  50% { box-shadow: 0 0 0 5px rgba(32, 182, 106, .12), 0 0 0 8px rgba(32, 182, 106, .08); }
+}
+
+.plumbing-page .site-header .header-phone {
+  color: #fff !important;
+  background: linear-gradient(135deg, #ff922b 0%, #ed681c 100%) !important;
+  border: 1px solid #e86c20 !important;
+  box-shadow: 0 8px 18px rgba(226, 100, 25, .22);
+}
+
+.plumbing-page .site-header .header-phone .ui-icon,
+.plumbing-page .site-header .header-phone span {
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+}
+
+.plumbing-page .site-header .header-phone:hover {
+  background: linear-gradient(135deg, #f47e1e 0%, #d95612 100%) !important;
+  transform: translateY(-1px);
+}
+
+.plumbing-page .site-header .header-social {
+  border: 1px solid transparent;
+  font-weight: 800;
+}
+
+.plumbing-page .site-header .header-vk {
+  color: #0756a9 !important;
+  background: #eaf3ff !important;
+  border-color: #d3e6ff !important;
+}
+
+.plumbing-page .site-header .header-vk .ui-icon {
+  display: inline-flex;
+  width: 23px;
+  height: 23px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  color: #fff !important;
+  background: #0077ff !important;
+  font-size: 15px;
+}
+
+.plumbing-page .site-header .header-max {
+  color: #5630b5 !important;
+  background: #f1edff !important;
+  border-color: #e2d9ff !important;
+}
+
+.plumbing-page .site-header .header-max .ui-icon {
+  display: inline-flex;
+  width: 23px;
+  height: 23px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 7px;
+  color: #fff !important;
+  background: #7650df !important;
+  font-size: 14px;
+}
+
+/* Replace the inherited beige active service tab with the site's blue accent. */
+.plumbing-page .site-header .nav-links > li.has-dropdown > a,
+.plumbing-page .site-header .nav-links > li.has-dropdown > a[aria-expanded="true"] {
+  color: #fff !important;
+  background: linear-gradient(135deg, #1679e8 0%, #0755b5 100%) !important;
+  border-color: transparent !important;
+  box-shadow: 0 5px 13px rgba(9, 91, 190, .18);
+}
+
+.plumbing-page .site-header .nav-links > li.has-dropdown > a .ui-icon {
+  color: #fff !important;
+}
+
+.plumbing-page .site-header .nav-links > li:not(.has-dropdown) > a:hover,
+.plumbing-page .site-header .nav-links > li:not(.has-dropdown) > a:focus-visible {
+  color: #075bb9 !important;
+  background: #edf5ff !important;
+}
+
+@media (max-width: 900px) {
+  .plumbing-page .site-header .header-promise {
+    min-height: 32px;
+    padding: 6px 10px;
+    font-size: .78rem;
+  }
+}
+
+@media (max-width: 700px) {
+  .plumbing-page .site-header .header-promise {
+    max-width: 100%;
+    min-height: 30px;
+    padding: 5px 9px;
+    gap: 7px;
+    font-size: .72rem;
+    white-space: normal;
+  }
+
+  .plumbing-page .site-header .header-phone {
+    background: linear-gradient(135deg, #ff922b 0%, #ed681c 100%) !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .plumbing-page .site-header .header-promise,
+  .plumbing-page .site-header .header-promise .status-dot {
+    animation: none;
+  }
+}
+
+
+/* v4: responsive header/navigation and stronger messenger marks. */
+.plumbing-page .site-header .header-social {
+  min-height: 42px;
+  padding: 7px 13px;
+  gap: 9px;
+  border-radius: 12px;
+  font-size: .88rem;
+  line-height: 1;
+  box-shadow: 0 5px 13px rgba(13, 47, 91, .08);
+  transition: transform .18s ease, box-shadow .18s ease, background-color .18s ease;
+}
+
+.plumbing-page .site-header .header-social:hover,
+.plumbing-page .site-header .header-social:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(13, 47, 91, .16);
+}
+
+.plumbing-page .site-header .header-vk {
+  color: #fff !important;
+  background: #0876e8 !important;
+  border-color: #0876e8 !important;
+}
+
+.plumbing-page .site-header .header-vk .ui-icon {
+  width: 27px;
+  height: 27px;
+  border-radius: 7px;
+  color: #0876e8 !important;
+  background: #fff !important;
+  font-size: 19px;
+  line-height: 1;
+}
+
+.plumbing-page .site-header .header-max {
+  color: #fff !important;
+  background: #6546d6 !important;
+  border-color: #6546d6 !important;
+}
+
+.plumbing-page .site-header .header-max .ui-icon {
+  width: 27px;
+  height: 27px;
+  border-radius: 7px;
+  color: #6546d6 !important;
+  background: #fff !important;
+  font-size: 17px;
+  line-height: 1;
+}
+
+/* Desktop navigation is neutral by default; blue appears on hover, focus or open. */
+@media (min-width: 801px) {
+  .plumbing-page .site-header .nav-links > li > a,
+  .plumbing-page .site-header .nav-links > li.has-dropdown > a,
+  .plumbing-page .site-header .nav-links > li.has-dropdown > a[aria-expanded="false"] {
+    color: #1b3552 !important;
+    background: transparent !important;
+    border-color: transparent !important;
+    box-shadow: none !important;
+    transition: color .18s ease, background-color .18s ease, box-shadow .18s ease;
+  }
+
+  .plumbing-page .site-header .nav-links > li > a:hover,
+  .plumbing-page .site-header .nav-links > li > a:focus-visible,
+  .plumbing-page .site-header .nav-links > li.has-dropdown > a[aria-expanded="true"] {
+    color: #fff !important;
+    background: linear-gradient(135deg, #1679e8 0%, #0755b5 100%) !important;
+    border-color: transparent !important;
+    box-shadow: 0 5px 14px rgba(9, 91, 190, .2) !important;
+    outline: none;
+  }
+
+  .plumbing-page .site-header .nav-links > li > a:hover .ui-icon,
+  .plumbing-page .site-header .nav-links > li > a:focus-visible .ui-icon {
+    color: #fff !important;
+  }
+
+  .plumbing-page .site-header .nav-mobile-phone,
+  .plumbing-page .site-header .nav-mobile-socials {
+    display: none !important;
+  }
+}
+
+/* Tablet and phone header: keep the brand, call action and menu on one line. */
+@media (max-width: 800px) {
+  .plumbing-page .site-header .container {
+    width: 100%;
+    max-width: none;
+    padding-right: 14px;
+    padding-left: 14px;
+  }
+
+  .plumbing-page .site-header .header-main {
+    display: flex !important;
+    width: 100%;
+    min-width: 0;
+    flex-wrap: nowrap !important;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding-top: 9px;
+    padding-bottom: 9px;
+  }
+
+  .plumbing-page .site-header .brand {
+    display: flex;
+    min-width: 0;
+    flex: 1 1 auto;
+    align-items: center;
+    gap: 9px;
+  }
+
+  .plumbing-page .site-header .brand-logo {
+    width: 42px !important;
+    height: 42px !important;
+    min-width: 42px;
+    flex: 0 0 42px;
+    font-size: 19px !important;
+    border-radius: 12px !important;
+  }
+
+  .plumbing-page .site-header .brand-text {
+    min-width: 0;
+  }
+
+  .plumbing-page .site-header .brand-name {
+    font-size: 16px !important;
+    line-height: 1.1;
+    white-space: nowrap;
+  }
+
+  .plumbing-page .site-header .brand-sub {
+    display: block;
+    max-width: 100%;
+    overflow: hidden;
+    font-size: 8px !important;
+    line-height: 1.25;
+    letter-spacing: .045em;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .plumbing-page .site-header .header-promise {
+    display: none !important;
+  }
+
+  .plumbing-page .site-header .header-actions {
+    display: flex !important;
+    min-width: 0;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 7px;
+    margin-left: auto;
+  }
+
+  .plumbing-page .site-header .header-actions .header-social {
+    display: none !important;
+  }
+
+  .plumbing-page .site-header .header-phone {
+    display: inline-flex !important;
+    width: 42px;
+    min-width: 42px;
+    height: 42px;
+    min-height: 42px;
+    align-items: center;
+    justify-content: center;
+    padding: 0 !important;
+    border-radius: 12px !important;
+  }
+
+  .plumbing-page .site-header .header-phone span {
+    display: none !important;
+  }
+
+  .plumbing-page .site-header .header-phone .ui-icon {
+    margin: 0 !important;
+    font-size: 18px;
+  }
+
+  .plumbing-page .site-header .burger {
+    display: inline-flex !important;
+    width: 42px;
+    min-width: 42px;
+    height: 42px;
+    align-items: center;
+    justify-content: center;
+    padding: 0 !important;
+    border: 1px solid #cfe0f3 !important;
+    border-radius: 12px !important;
+    color: #075bb9 !important;
+    background: #edf5ff !important;
+    box-shadow: none !important;
+    font-size: 21px;
+  }
+
+  .plumbing-page .site-header .nav {
+    display: none !important;
+    width: 100%;
+    margin: 0 0 10px;
+    padding: 8px 0 13px;
+    border-top: 1px solid #e2ebf5;
+    background: #fff;
+  }
+
+  .plumbing-page .site-header .nav.open {
+    display: block !important;
+  }
+
+  .plumbing-page .site-header .nav-links {
+    display: flex !important;
+    width: 100%;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 4px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .plumbing-page .site-header .nav-links > li {
+    display: block;
+    width: 100%;
+    margin: 0;
+  }
+
+  .plumbing-page .site-header .nav-links > li > a {
+    display: flex !important;
+    min-height: 43px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 13px !important;
+    border: 1px solid transparent !important;
+    border-radius: 10px !important;
+    color: #173452 !important;
+    background: transparent !important;
+    font-size: .96rem;
+    font-weight: 700;
+  }
+
+  .plumbing-page .site-header .nav-links > li > a:active,
+  .plumbing-page .site-header .nav-links > li > a:focus-visible,
+  .plumbing-page .site-header .nav-links > li.has-dropdown.open > a {
+    color: #fff !important;
+    background: #0968cb !important;
+    border-color: #0968cb !important;
+  }
+
+  .plumbing-page .site-header .nav-links > li.has-dropdown > a .ui-icon {
+    color: inherit !important;
+  }
+
+  .plumbing-page .site-header .dropdown {
+    position: static !important;
+    display: none;
+    width: auto !important;
+    min-width: 0 !important;
+    margin: 3px 0 7px 12px !important;
+    padding: 6px !important;
+    border: 1px solid #dce8f5 !important;
+    border-radius: 12px !important;
+    background: #f5f9fe !important;
+    box-shadow: none !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+  }
+
+  .plumbing-page .site-header .nav-links > li.has-dropdown.open > .dropdown {
+    display: block !important;
+  }
+
+  .plumbing-page .site-header .dropdown a {
+    display: block;
+    padding: 10px 11px !important;
+    border-radius: 8px;
+    color: #1b3552 !important;
+    background: transparent !important;
+    font-size: .9rem;
+  }
+
+  .plumbing-page .site-header .dropdown a:hover,
+  .plumbing-page .site-header .dropdown a:focus-visible {
+    color: #075bb9 !important;
+    background: #e4f0ff !important;
+  }
+
+  .plumbing-page .site-header .nav-mobile-phone,
+  .plumbing-page .site-header .nav-mobile-socials {
+    display: block !important;
+    margin-top: 7px !important;
+  }
+
+  .plumbing-page .site-header .nav-mobile-phone > a {
+    color: #fff !important;
+    background: linear-gradient(135deg, #ff922b, #ed681c) !important;
+  }
+
+  .plumbing-page .site-header .nav-mobile-socials__inner {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+    padding: 5px 0 0;
+  }
+
+  .plumbing-page .site-header .nav-mobile-messenger {
+    display: flex;
+    min-height: 44px;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 9px 10px;
+    border-radius: 11px;
+    color: #fff !important;
+    font-size: .88rem;
+    font-weight: 800;
+    text-decoration: none;
+  }
+
+  .plumbing-page .site-header .nav-mobile-messenger--vk {
+    background: #0876e8 !important;
+  }
+
+  .plumbing-page .site-header .nav-mobile-messenger--max {
+    background: #6546d6 !important;
+  }
+
+  .plumbing-page .site-header .nav-mobile-messenger .ui-icon {
+    color: #fff !important;
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 380px) {
+  .plumbing-page .site-header .container {
+    padding-right: 10px;
+    padding-left: 10px;
+  }
+
+  .plumbing-page .site-header .brand-sub {
+    display: none !important;
+  }
+
+  .plumbing-page .site-header .brand-name {
+    font-size: 15px !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .plumbing-page .site-header .header-social,
+  .plumbing-page .site-header .nav-links > li > a {
+    transition: none !important;
+  }
+}
+
+/* ===== Furniture service page: blue hero, large catalogue, unified content/pricing ===== */
+
+  /* ===== ФИКС ЧИТАЕМОСТИ ТЕКСТА В ГЕРОЕ ===== */
+  body.furniture-page .tile-hero{
+    background: radial-gradient(900px 420px at 12% 100%, rgba(255, 107, 53, 0.30), transparent 65%),
+                linear-gradient(160deg, #262A2F 0%, #1B1E23 60%, #17191D 100%) !important;
+  }
+  body.furniture-page .tile-hero h1{
+    line-height: 1.25 !important;
+    letter-spacing: -0.02em !important;
+    margin-bottom: 20px !important;
+    font-size: clamp(2rem, 4vw, 2.5rem) !important;
+    text-wrap: balance;
+  }
+  body.furniture-page .tile-hero h1 em{
+    display: inline;
+    margin: 0;
+    color: #ff6b35;
+    font-style: normal;
+  }
+  body.furniture-page .tile-hero p{
+    font-size: 0.95rem !important;
+    line-height: 1.6 !important;
+    margin-bottom: 28px !important;
+    color: rgba(255, 255, 255, 0.85) !important;
+  }
+  body.furniture-page .form-card .note{ color: var(--muted) !important; font-size: 0.75rem !important; }
+  body.furniture-page .form-card .note a{ color: var(--accent) !important; text-decoration: underline; }
+
+  /* ===== ЯКОРНАЯ НАВИГАЦИЯ ===== */
+  html{ scroll-behavior: smooth; }
+
+  body.furniture-page .anchor-nav{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin: 26px 0 6px;
+  }
+  body.furniture-page .anchor-link{
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 22px;
+    border-radius: 100px;
+    background: #fff;
+    border: 1px solid rgba(0, 0, 0, .10);
+    color: #1B1E23;
+    font-weight: 600;
+    font-size: .92rem;
+    text-decoration: none;
+    transition: .2s ease;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .05);
+    white-space: nowrap;
+  }
+  body.furniture-page .anchor-link .ui-icon{ font-size: 1.1rem; color: #ff6b35; transition: .2s; }
+  body.furniture-page .anchor-link:hover{
+    background: #ff6b35;
+    border-color: #ff6b35;
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(255, 107, 53, .30);
+  }
+  body.furniture-page .anchor-link:hover .ui-icon{ color: #fff; }
+
+  /* Отступ прокрутки под липкую шапку */
+  body.furniture-page #form,
+body.furniture-page #portfolio,
+body.furniture-page #price,
+body.furniture-page #services{ scroll-margin-top: 90px; }
+
+
+
+  /* ===== ОБНОВЛЁННЫЙ СИНИЙ HERO И КАТАЛОГ МЕБЕЛИ ===== */
+  body.furniture-page .furn-hero{
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    grid-template-columns: minmax(0, 1.08fr) minmax(340px, .92fr);
+    min-height: 430px;
+    margin: 18px 0 0;
+    overflow: hidden;
+    border-radius: 26px;
+    color: #fff;
+    background: linear-gradient(135deg, #062957 0%, #06438d 100%);
+    box-shadow: 0 18px 42px rgba(8, 42, 91, .16);
+  }
+  body.furniture-page .furn-hero-copy{
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: clamp(28px, 3.2vw, 48px) clamp(24px, 3vw, 42px);
+    background: linear-gradient(115deg, #062a5a 0%, #063a7e 78%, rgba(6,58,126,.94) 100%);
+  }
+  body.furniture-page .furn-hero-copy::after{
+    content: "";
+    position: absolute;
+    z-index: -1;
+    right: -62px;
+    top: -18%;
+    width: 120px;
+    height: 136%;
+    border-radius: 50%;
+    background: linear-gradient(90deg, rgba(7,62,132,.95), rgba(7,62,132,0));
+    pointer-events: none;
+  }
+  body.furniture-page .furn-eyebrow{
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 15px;
+    color: #dceaff;
+    font-size: .76rem;
+    font-weight: 800;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+  }
+  body.furniture-page .furn-eyebrow .ui-icon{
+    display: inline-grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    background: #1265c8;
+    color: #fff;
+    font-size: 1.2rem;
+    letter-spacing: 0;
+  }
+  body.furniture-page .furn-hero h1{
+    max-width: 700px;
+    margin: 0 0 8px;
+    color: #fff !important;
+    font-size: clamp(2.2rem, 4.2vw, 3.55rem);
+    font-weight: 800;
+    line-height: 1.04;
+    letter-spacing: -.045em;
+    text-wrap: balance;
+  }
+  body.furniture-page .furn-hero-tagline{
+    margin: 0 0 14px;
+    color: #ffad39;
+    font-size: clamp(1.25rem, 2.2vw, 1.9rem);
+    font-weight: 800;
+    line-height: 1.2;
+  }
+  body.furniture-page .furn-hero-description{
+    max-width: 650px;
+    margin: 0 0 22px;
+    color: rgba(255,255,255,.92);
+    font-size: clamp(.95rem, 1.15vw, 1.05rem);
+    line-height: 1.58;
+  }
+  body.furniture-page .furn-hero-benefits{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 0;
+    margin: 0 0 22px;
+    padding: 0;
+    list-style: none;
+  }
+  body.furniture-page .furn-hero-benefits li{
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-width: 135px;
+    max-width: 190px;
+    padding: 0 13px;
+    color: #f4f8ff;
+    font-size: .83rem;
+    font-weight: 700;
+    line-height: 1.25;
+    border-right: 1px solid rgba(255,255,255,.22);
+  }
+  body.furniture-page .furn-hero-benefits li:first-child{ padding-left: 0; }
+  body.furniture-page .furn-hero-benefits li:last-child{ border-right: 0; }
+  body.furniture-page .furn-hero-benefits .ui-icon{ color: #ffb34e; font-size: 1.35rem; flex: 0 0 auto; }
+  body.furniture-page .furn-hero-actions{ display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+  body.furniture-page .furn-hero-actions .btn{ min-height: 52px; padding: 13px 22px; border-radius: 13px; font-weight: 800; }
+  body.furniture-page .furn-hero-actions .btn-primary{ background: linear-gradient(135deg, #ff9a16, #ff6b0b); border-color: #ff8a10; color: #fff; box-shadow: 0 9px 22px rgba(255,112,13,.24); }
+  body.furniture-page .furn-hero-actions .btn-outline{ color: #fff; border: 1.5px solid rgba(255,255,255,.8); background: rgba(255,255,255,.04); }
+  body.furniture-page .furn-hero-media{ position: relative; min-height: 430px; overflow: hidden; background: #dce5ed; }
+  body.furniture-page .furn-hero-media::before{
+    content: ""; position: absolute; z-index: 1; inset: 0 auto 0 0; width: 18%;
+    background: linear-gradient(90deg, #073b7c 0%, rgba(7,59,124,.65) 35%, transparent 100%);
+    pointer-events: none;
+  }
+  body.furniture-page .furn-hero-media img{ display: block; width: 100%; height: 100%; min-height: 430px; object-fit: cover; object-position: 54% center; }
+  body.furniture-page .furn-catalog{ padding: 32px 0 24px; }
+  body.furniture-page .furn-catalog-head{ text-align: center; margin: 0 auto 20px; }
+  body.furniture-page .furn-catalog-head h2{ margin: 0; color: #102b4d; font-size: clamp(1.6rem, 2.6vw, 2.15rem); font-weight: 800; letter-spacing: -.035em; line-height: 1.2; }
+  body.furniture-page .furn-catalog-head h2::after{ content: ""; display: block; width: 72px; height: 4px; margin: 10px auto 0; border-radius: 20px; background: #1680e8; }
+  body.furniture-page .furn-catalog-head p{ margin: 10px 0 0; color: #596a7f; font-size: .98rem; line-height: 1.5; }
+  body.furniture-page .furn-catalog-grid{ display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+  body.furniture-page .furn-catalog-card{
+    position: relative; display: block; min-width: 0; min-height: 228px; overflow: hidden;
+    border-radius: 18px; background: #0c2d5a; color: #fff; text-decoration: none !important;
+    box-shadow: 0 9px 22px rgba(9,39,78,.12); transform: translateZ(0);
+  }
+  body.furniture-page .furn-catalog-card img{ display: block; width: 100%; height: 228px; object-fit: cover; object-position: center; transition: transform .35s ease; }
+  body.furniture-page .furn-catalog-card::after{ content: ""; position: absolute; inset: 35% 0 0; background: linear-gradient(180deg, transparent 0%, rgba(3,19,43,.32) 28%, rgba(3,22,49,.92) 100%); }
+  body.furniture-page .furn-catalog-card:hover img,
+body.furniture-page .furn-catalog-card:focus-visible img{ transform: scale(1.045); }
+  body.furniture-page .furn-catalog-card:focus-visible{ outline: 3px solid #ff9a20; outline-offset: 3px; }
+  body.furniture-page .furn-catalog-card-content{ position: absolute; z-index: 2; left: 16px; right: 14px; bottom: 14px; display: flex; align-items: end; gap: 12px; }
+  body.furniture-page .furn-catalog-icon{ display: inline-grid; place-items: center; flex: 0 0 42px; width: 42px; height: 42px; border: 1px solid rgba(255,255,255,.8); border-radius: 12px; background: rgba(255,255,255,.13); color: #fff; font-size: 1.35rem; backdrop-filter: blur(6px); }
+  body.furniture-page .furn-catalog-copy{ min-width: 0; flex: 1; }
+  body.furniture-page .furn-catalog-copy strong{ display: block; margin: 0 0 4px; color: #fff; font-size: 1.02rem; font-weight: 800; line-height: 1.2; }
+  body.furniture-page .furn-catalog-copy span{ display: block; color: rgba(255,255,255,.88); font-size: .78rem; line-height: 1.35; }
+  body.furniture-page .furn-catalog-arrow{ display: inline-grid; place-items: center; flex: 0 0 34px; width: 34px; height: 34px; margin-bottom: 2px; border-radius: 50%; background: #fff; color: #126bd1; font-size: 1.2rem; transition: transform .2s ease; }
+  body.furniture-page .furn-catalog-card:hover .furn-catalog-arrow{ transform: translateX(3px); }
+  body.furniture-page .furn-catalog-note{ margin: 12px 0 0; color: #78889a; text-align: center; font-size: .78rem; }
+  @media (max-width: 1050px) {
+    body.furniture-page .furn-hero{ grid-template-columns: minmax(0, 1fr) minmax(290px, .78fr); min-height: 400px; }
+    body.furniture-page .furn-hero-media,
+body.furniture-page .furn-hero-media img{ min-height: 400px; }
+    body.furniture-page .furn-hero-benefits li{ min-width: 118px; padding: 0 9px; font-size: .77rem; }
+    body.furniture-page .furn-catalog-grid{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 700px) {
+    body.furniture-page .furn-hero{ display: flex; flex-direction: column; min-height: 0; margin-top: 12px; border-radius: 20px; }
+    body.furniture-page .furn-hero-copy{ padding: 25px 20px 22px; }
+    body.furniture-page .furn-hero-copy::after,
+body.furniture-page .furn-hero-media::before{ display: none; }
+    body.furniture-page .furn-eyebrow{ margin-bottom: 12px; font-size: .68rem; }
+    body.furniture-page .furn-eyebrow .ui-icon{ width: 30px; height: 30px; font-size: 1.05rem; }
+    body.furniture-page .furn-hero h1{ font-size: clamp(2rem, 8.5vw, 2.65rem); line-height: 1.05; margin-bottom: 8px; }
+    body.furniture-page .furn-hero-tagline{ font-size: clamp(1.18rem, 5.2vw, 1.5rem); margin-bottom: 12px; }
+    body.furniture-page .furn-hero-description{ font-size: .94rem; line-height: 1.55; margin-bottom: 18px; }
+    body.furniture-page .furn-hero-benefits{ display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 8px; margin-bottom: 20px; }
+    body.furniture-page .furn-hero-benefits li{ min-width: 0; max-width: none; padding: 0 7px 0 0; border-right: 0; font-size: .77rem; }
+    body.furniture-page .furn-hero-benefits li:first-child{ padding-left: 0; }
+    body.furniture-page .furn-hero-benefits .ui-icon{ font-size: 1.2rem; }
+    body.furniture-page .furn-hero-actions{ display: grid; grid-template-columns: 1fr; gap: 10px; }
+    body.furniture-page .furn-hero-actions .btn{ width: 100%; min-height: 48px; justify-content: center; }
+    body.furniture-page .furn-hero-media{ min-height: 0; height: 245px; }
+    body.furniture-page .furn-hero-media img{ min-height: 0; height: 245px; object-position: 56% 42%; }
+    body.furniture-page .furn-catalog{ padding: 25px 0 18px; }
+    body.furniture-page .furn-catalog-head{ margin-bottom: 15px; }
+    body.furniture-page .furn-catalog-head h2{ font-size: 1.5rem; }
+    body.furniture-page .furn-catalog-head p{ font-size: .88rem; }
+    body.furniture-page .furn-catalog-grid{ grid-template-columns: 1fr 1fr; gap: 11px; }
+    body.furniture-page .furn-catalog-card,
+body.furniture-page .furn-catalog-card img{ min-height: 180px; height: 180px; }
+    body.furniture-page .furn-catalog-card-content{ left: 10px; right: 9px; bottom: 10px; gap: 7px; }
+    body.furniture-page .furn-catalog-icon{ flex-basis: 31px; width: 31px; height: 31px; border-radius: 9px; font-size: 1rem; }
+    body.furniture-page .furn-catalog-copy strong{ font-size: .84rem; }
+    body.furniture-page .furn-catalog-copy span{ font-size: .68rem; line-height: 1.25; }
+    body.furniture-page .furn-catalog-arrow{ flex-basis: 27px; width: 27px; height: 27px; font-size: 1rem; }
+  }
+  @media (max-width: 390px) {
+    body.furniture-page .furn-catalog-grid{ grid-template-columns: 1fr; }
+    body.furniture-page .furn-catalog-card,
+body.furniture-page .furn-catalog-card img{ height: 205px; min-height: 205px; }
+  }
+
+
+
+  /* ===== ЕДИНЫЙ СИНЕ-БЕЛЫЙ СТИЛЬ НИЖНИХ БЛОКОВ СТРАНИЦЫ СБОРКИ ===== */
+  body.furniture-page #main-content > .section,
+body.furniture-page #main-content > .pricing{
+    position: relative;
+    margin: 30px 0 0;
+    padding: clamp(24px, 3vw, 38px);
+    border: 1px solid #dce8f6;
+    border-radius: 24px;
+    background: linear-gradient(180deg, #f8fbff 0%, #eef5fd 100%);
+    box-shadow: 0 12px 30px rgba(13, 57, 111, .055);
+  }
+  body.furniture-page #main-content > .section .section-sub,
+body.furniture-page #main-content > .pricing .section-sub{
+    color: #176bc3 !important;
+    font-weight: 800;
+    letter-spacing: .13em;
+  }
+  body.furniture-page #main-content > .section .section-title,
+body.furniture-page #main-content > .pricing .section-title{
+    color: #102e54 !important;
+    letter-spacing: -.035em;
+    line-height: 1.18;
+  }
+  body.furniture-page #main-content > .section p,
+body.furniture-page #main-content > .pricing p{
+    color: #52657d;
+  }
+  body.furniture-page #main-content > .section a:not(.btn),
+body.furniture-page #main-content > .pricing a:not(.btn){
+    color: #1268c2;
+    font-weight: 700;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+  }
+
+  /* Карточки услуг и этапов: одинаковая геометрия, спокойный синий акцент. */
+  body.furniture-page #services .services-grid,
+body.furniture-page #about-assembly .services-grid{
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 18px !important;
+    align-items: stretch;
+    margin-top: 24px;
+  }
+  body.furniture-page #services .card,
+body.furniture-page #about-assembly .card,
+body.furniture-page #faq .card,
+body.furniture-page #portfolio .card{
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid #dbe7f3 !important;
+    border-radius: 18px !important;
+    background: #fff !important;
+    box-shadow: 0 8px 22px rgba(10, 47, 91, .075) !important;
+    transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+  }
+  body.furniture-page #services .card:hover,
+body.furniture-page #about-assembly .card:hover,
+body.furniture-page #faq .card:hover,
+body.furniture-page #portfolio .card:hover{
+    transform: translateY(-3px);
+    border-color: #9dc5ef !important;
+    box-shadow: 0 14px 28px rgba(10, 66, 130, .12) !important;
+  }
+  body.furniture-page #services .card-body,
+body.furniture-page #about-assembly .card-body,
+body.furniture-page #faq .card-body,
+body.furniture-page #portfolio .card-body{
+    padding: 22px !important;
+  }
+  body.furniture-page #services .card-icon{
+    display: inline-grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    margin-bottom: 14px;
+    border: 1px solid #cfe2f8;
+    border-radius: 14px;
+    background: linear-gradient(145deg, #eaf4ff, #dcecff);
+    color: #1167c5 !important;
+    font-size: 1.45rem;
+  }
+  body.furniture-page #services .card h3,
+body.furniture-page #about-assembly .card h3,
+body.furniture-page #faq .card h3,
+body.furniture-page #portfolio .card h3{
+    margin: 0 0 12px;
+    color: #12355f !important;
+    font-size: 1.08rem;
+    line-height: 1.3;
+    font-weight: 800;
+  }
+  body.furniture-page #services .card-list{
+    margin: 0 0 16px;
+    padding-left: 18px;
+    color: #50627a;
+    line-height: 1.55;
+  }
+  body.furniture-page #services .card-list li{ margin: 7px 0; }
+  body.furniture-page #services .card-price{
+    display: inline-flex;
+    align-items: center;
+    min-height: 34px;
+    margin-top: 3px;
+    padding: 6px 12px;
+    border: 1px solid #c9def5;
+    border-radius: 10px;
+    background: #edf6ff;
+    color: #0c5bb2 !important;
+    font-weight: 900;
+    font-size: .94rem;
+  }
+  body.furniture-page #services .card .btn{
+    width: 100%;
+    min-height: 44px;
+    justify-content: center;
+    border-radius: 11px;
+    font-weight: 800;
+  }
+  body.furniture-page #services .card .btn-outline{
+    border-color: #9dbfe5;
+    color: #145da9;
+    background: #f7fbff;
+  }
+  body.furniture-page #services .card .btn-primary{
+    border-color: #1269c8;
+    background: #1269c8;
+    color: #fff;
+  }
+  body.furniture-page #about-assembly .card p,
+body.furniture-page #faq .card p,
+body.furniture-page #portfolio .card p{
+    margin: 0;
+    color: #596c83;
+    line-height: 1.65;
+  }
+  body.furniture-page #about-assembly .card h3{ margin-bottom: 9px; }
+
+  /* Примеры видов работ — единая фотогалерея с ровными карточками. */
+  body.furniture-page #portfolio .gallery{
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 18px !important;
+    margin-top: 24px;
+    align-items: stretch;
+  }
+  body.furniture-page #portfolio .card-img{
+    height: 190px;
+    overflow: hidden;
+    background: #dce8f6;
+  }
+  body.furniture-page #portfolio .card-img img{
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .35s ease;
+  }
+  body.furniture-page #portfolio .card:hover .card-img img{ transform: scale(1.035); }
+  body.furniture-page #portfolio .card-body{ padding: 18px 20px 21px !important; }
+  body.furniture-page #portfolio .card h3{ margin-bottom: 8px; }
+  body.furniture-page #portfolio > p:last-child{
+    margin: 18px auto 0 !important;
+    max-width: 850px;
+    text-align: center;
+    color: #718198 !important;
+    font-size: .84rem !important;
+  }
+
+  /* Прайс-лист: единая синяя шапка таблиц, разделители и адаптивная прокрутка. */
+  body.furniture-page #price > h3{
+    margin: 30px 0 12px !important;
+    padding: 0 0 0 14px;
+    border-left: 4px solid #1675d1;
+    color: #14365e;
+    font-size: 1.15rem;
+    font-weight: 850;
+    line-height: 1.35;
+  }
+  body.furniture-page #price .table-wrap{
+    overflow-x: auto;
+    border: 1px solid #d8e5f3;
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 7px 18px rgba(10, 47, 91, .05);
+  }
+  body.furniture-page #price table{
+    width: 100%;
+    min-width: 360px;
+    border: 0;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: #fff;
+  }
+  body.furniture-page #price thead th{
+    padding: 14px 18px;
+    border: 0;
+    background: #0c3c78;
+    color: #fff;
+    text-align: left;
+    font-size: .9rem;
+    font-weight: 800;
+  }
+  body.furniture-page #price thead th:first-child{ border-radius: 14px 0 0 0; }
+  body.furniture-page #price thead th:last-child{ border-radius: 0 14px 0 0; text-align: right; }
+  body.furniture-page #price tbody td{
+    padding: 12px 18px;
+    border: 0;
+    border-bottom: 1px solid #e8eff7;
+    color: #405670;
+    font-size: .92rem;
+    line-height: 1.45;
+  }
+  body.furniture-page #price tbody tr:nth-child(even) td{ background: #f5f9fe; }
+  body.furniture-page #price tbody tr:last-child td{ border-bottom: 0; }
+  body.furniture-page #price tbody td:last-child{
+    width: 1%;
+    white-space: nowrap;
+    text-align: right;
+    color: #0c5fb9;
+    font-weight: 850;
+  }
+  body.furniture-page #price > p{
+    margin: 22px auto 0 !important;
+    max-width: 900px;
+    color: #5b6d84 !important;
+    line-height: 1.65;
+  }
+  body.furniture-page .furn-price-more .btn{
+    border: 1px solid #1269c8;
+    border-radius: 12px;
+    background: #1269c8;
+    color: #fff;
+    font-weight: 800;
+  }
+
+  /* Форма заказа и FAQ поддерживают ту же палитру. */
+  body.furniture-page #main-content > .cta{
+    margin: 32px 0 0;
+    padding: clamp(24px, 3vw, 38px);
+    border: 1px solid #0b4a8f;
+    border-radius: 24px;
+    background: linear-gradient(135deg, #062957 0%, #0b4b92 100%);
+    box-shadow: 0 14px 32px rgba(7, 46, 94, .13);
+    color: #fff;
+  }
+  body.furniture-page #main-content > .cta h2{ color: #fff; }
+  body.furniture-page #main-content > .cta p,
+body.furniture-page #main-content > .cta .cta-list{ color: rgba(255,255,255,.9); }
+  body.furniture-page #main-content > .cta .cta-list .ui-icon{ color: #ffb34e; }
+  body.furniture-page #main-content > .cta .form-card{
+    border: 1px solid #dce8f6;
+    border-radius: 18px;
+    background: #fff;
+    color: #18395e;
+    box-shadow: 0 10px 24px rgba(0,0,0,.12);
+  }
+  body.furniture-page #main-content > .cta .form-card h3{ color: #12355f; }
+  body.furniture-page #main-content > .cta .form-card .btn-accent{
+    border: 0;
+    border-radius: 11px;
+    background: linear-gradient(135deg, #ff9a16, #f36b13);
+    color: #fff;
+    font-weight: 850;
+  }
+  body.furniture-page #faq .card{ border-left: 4px solid #2b80d6 !important; }
+
+  @media (max-width: 1050px) {
+    body.furniture-page #services .services-grid,
+body.furniture-page #about-assembly .services-grid,
+body.furniture-page #portfolio .gallery{ grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+  }
+  @media (max-width: 650px) {
+    body.furniture-page #main-content > .section,
+body.furniture-page #main-content > .pricing,
+body.furniture-page #main-content > .cta{
+      margin-top: 22px;
+      padding: 22px 16px;
+      border-radius: 19px;
+    }
+    body.furniture-page #services .services-grid,
+body.furniture-page #about-assembly .services-grid,
+body.furniture-page #portfolio .gallery{ grid-template-columns: 1fr !important; gap: 13px !important; }
+    body.furniture-page #services .card-body,
+body.furniture-page #about-assembly .card-body,
+body.furniture-page #faq .card-body{ padding: 18px !important; }
+    body.furniture-page #portfolio .card-img{ height: 210px; }
+    body.furniture-page #price > h3{ margin-top: 24px !important; font-size: 1.04rem; }
+    body.furniture-page #price thead th,
+body.furniture-page #price tbody td{ padding: 11px 12px; font-size: .84rem; }
+    body.furniture-page #price tbody td:last-child{ white-space: normal; }
+    body.furniture-page #main-content > .cta{ display: grid; grid-template-columns: 1fr; gap: 20px; }
+  }
+
+
+
+  /* Точная настройка подписей фотокаталога: чтобы длинные названия не теснили друг друга. */
+  body.furniture-page .furn-catalog-card{ min-height: 238px; }
+  body.furniture-page .furn-catalog-card img{ height: 238px; }
+  body.furniture-page .furn-catalog-card-content{
+    align-items: center;
+    left: 13px;
+    right: 13px;
+    bottom: 13px;
+    gap: 9px;
+    padding-right: 36px;
+  }
+  body.furniture-page .furn-catalog-icon{ flex-basis: 38px; width: 38px; height: 38px; }
+  body.furniture-page .furn-catalog-copy{ min-width: 0; width: 100%; }
+  body.furniture-page .furn-catalog-copy strong{
+    max-width: 100%;
+    font-size: .94rem;
+    line-height: 1.16;
+    overflow-wrap: anywhere;
+  }
+  body.furniture-page .furn-catalog-copy span{ font-size: .74rem; line-height: 1.28; }
+  body.furniture-page .furn-catalog-arrow{
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    flex-basis: 30px;
+    width: 30px;
+    height: 30px;
+  }
+  @media (max-width: 1050px) {
+    body.furniture-page .furn-catalog-card,
+body.furniture-page .furn-catalog-card img{ min-height: 228px; height: 228px; }
+  }
+  @media (max-width: 650px) {
+    body.furniture-page .furn-catalog-grid{ grid-template-columns: 1fr !important; }
+    body.furniture-page .furn-catalog-card,
+body.furniture-page .furn-catalog-card img{ min-height: 218px; height: 218px; }
+    body.furniture-page .furn-catalog-copy strong{ font-size: 1rem; }
+    body.furniture-page .furn-catalog-copy span{ font-size: .8rem; }
+  }
+
+
+
+/* ===== MOBILE CATALOG POLISH v3 ===== */
+body.furniture-page #catalog{
+  scroll-margin-top: 118px;
+  padding-top: 38px;
+}
+body.furniture-page .furn-catalog-head{
+  padding: 0 14px;
+  margin-bottom: 24px;
+}
+body.furniture-page .furn-catalog-head h2{
+  max-width: 760px;
+  margin-inline: auto;
+  line-height: 1.24;
+  text-wrap: balance;
+}
+body.furniture-page .furn-catalog-card{
+  isolation: isolate;
+  border: 1px solid rgba(14, 67, 128, .12);
+  min-height: 238px;
+  height: 238px;
+}
+body.furniture-page .furn-catalog-card img{
+  width: 100%;
+  height: 100%;
+  min-height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+body.furniture-page .furn-catalog-card::after{
+  inset: 42% 0 0;
+  background: linear-gradient(180deg, rgba(4, 25, 55, 0) 0%, rgba(4, 25, 55, .50) 34%, rgba(4, 25, 55, .94) 100%);
+}
+body.furniture-page .furn-catalog-card-content{
+  left: 14px;
+  right: 14px;
+  bottom: 13px;
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr);
+  align-items: center;
+  gap: 10px;
+  padding-right: 43px;
+}
+body.furniture-page .furn-catalog-icon{
+  flex: none;
+  width: 40px;
+  height: 40px;
+}
+body.furniture-page .furn-catalog-copy{
+  width: auto;
+  min-width: 0;
+  overflow: hidden;
+}
+body.furniture-page .furn-catalog-copy strong{
+  display: -webkit-box;
+  max-width: 100%;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow-wrap: normal;
+  word-break: normal;
+  font-size: .98rem;
+  line-height: 1.22;
+  margin-bottom: 5px;
+}
+body.furniture-page .furn-catalog-copy span{
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  font-size: .78rem;
+  line-height: 1.32;
+}
+body.furniture-page .furn-catalog-arrow{
+  right: 0;
+  bottom: 4px;
+  flex: none;
+  width: 32px;
+  height: 32px;
+}
+
+@media (max-width: 700px) {
+  body.furniture-page #catalog{ padding-top: 32px; }
+  body.furniture-page .furn-catalog-head{ margin-bottom: 20px; }
+  body.furniture-page .furn-catalog-head h2{
+    max-width: 100%;
+    padding-inline: 8px;
+    font-size: clamp(1.38rem, 6vw, 1.65rem);
+    line-height: 1.25;
+  }
+  body.furniture-page .furn-catalog-head p{ max-width: 34rem; margin-inline: auto; line-height: 1.48; }
+  body.furniture-page .furn-catalog-grid{
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 16px;
+  }
+  body.furniture-page .furn-catalog-card{
+    width: 100%;
+    height: 232px;
+    min-height: 232px;
+    border-radius: 20px;
+  }
+  body.furniture-page .furn-catalog-card img{ height: 232px; min-height: 232px; }
+  body.furniture-page .furn-catalog-card-content{
+    left: 14px;
+    right: 13px;
+    bottom: 14px;
+    grid-template-columns: 40px minmax(0, 1fr);
+    gap: 10px;
+    padding-right: 45px;
+  }
+  body.furniture-page .furn-catalog-copy strong{ font-size: 1rem; line-height: 1.22; }
+  body.furniture-page .furn-catalog-copy span{ font-size: .82rem; line-height: 1.34; }
+  body.furniture-page .furn-catalog-arrow{ width: 34px; height: 34px; bottom: 3px; }
+  body.furniture-page .furn-catalog-note{ padding: 0 14px; line-height: 1.45; }
+
+  /* Floating controls remain available but no longer dominate the card content. */
+  body.furniture-page .call-btn,
+body.furniture-page .top-btn{
+    width: 44px !important;
+    height: 44px !important;
+    min-width: 44px !important;
+    min-height: 44px !important;
+    opacity: .94;
+  }
+  body.furniture-page .call-btn{ left: 12px !important; bottom: max(12px, env(safe-area-inset-bottom)) !important; }
+  body.furniture-page .top-btn{ right: 12px !important; bottom: max(12px, env(safe-area-inset-bottom)) !important; }
+}
+
+@media (max-width: 360px) {
+  body.furniture-page .furn-catalog-card{ height: 222px; min-height: 222px; }
+  body.furniture-page .furn-catalog-card img{ height: 222px; min-height: 222px; }
+  body.furniture-page .furn-catalog-card-content{ left: 11px; right: 11px; gap: 8px; grid-template-columns: 36px minmax(0, 1fr); padding-right: 42px; }
+  body.furniture-page .furn-catalog-icon{ width: 36px; height: 36px; }
+  body.furniture-page .furn-catalog-copy strong{ font-size: .93rem; }
+  body.furniture-page .furn-catalog-copy span{ font-size: .76rem; }
+}
+
+
+
+/* ===== FIX v4: одинаковые CTA и фото без увеличения/обрезки ===== */
+body.furniture-page #services .card a.btn[href="#form"]{
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 100% !important;
+  min-height: 46px !important;
+  margin-top: 10px !important;
+  border: 1px solid #c46c48 !important;
+  border-radius: 11px !important;
+  background: linear-gradient(135deg, #d78355 0%, #bd6846 100%) !important;
+  color: #fff !important;
+  box-shadow: 0 7px 16px rgba(189, 104, 70, .18) !important;
+  font-weight: 800 !important;
+  text-decoration: none !important;
+}
+body.furniture-page #services .card a.btn[href="#form"]:hover,
+body.furniture-page #services .card a.btn[href="#form"]:focus-visible{
+  border-color: #a95435 !important;
+  background: linear-gradient(135deg, #c96e48 0%, #a95435 100%) !important;
+  color: #fff !important;
+  transform: translateY(-1px);
+}
+
+/* Каталог сохраняет исходную композицию каждой фотографии: никакого cover-зума. */
+body.furniture-page .furn-catalog-card{
+  height: auto !important;
+  min-height: 0 !important;
+  aspect-ratio: 864 / 378 !important;
+  background: #eaf0f7 !important;
+}
+body.furniture-page .furn-catalog-card img{
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 0 !important;
+  object-fit: contain !important;
+  object-position: center center !important;
+  transform: none !important;
+  transition: none !important;
+  background: #eaf0f7 !important;
+}
+body.furniture-page .furn-catalog-card:hover img,
+body.furniture-page .furn-catalog-card:focus-visible img{
+  transform: none !important;
+}
+@media (max-width: 700px) {
+  body.furniture-page .furn-catalog-card{
+    height: auto !important;
+    min-height: 0 !important;
+    aspect-ratio: 864 / 378 !important;
+  }
+  body.furniture-page .furn-catalog-card img{
+    height: 100% !important;
+    min-height: 0 !important;
+  }
+}
+
+
+
+/* ===== CATALOG v5: крупные карточки, фото целиком, без внутренних полей ===== */
+body.furniture-page .furn-catalog{
+  padding: 38px 0 30px !important;
+}
+body.furniture-page .furn-catalog-grid{
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 22px !important;
+  align-items: stretch;
+}
+body.furniture-page .furn-catalog-card{
+  display: flex !important;
+  flex-direction: column !important;
+  position: relative !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  aspect-ratio: auto !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  overflow: hidden !important;
+  border: 0 !important;
+  border-radius: 20px !important;
+  background: #0b2f61 !important;
+  color: #fff !important;
+  box-shadow: 0 12px 28px rgba(8, 39, 82, .15) !important;
+  text-decoration: none !important;
+  transform: translateZ(0);
+}
+body.furniture-page .furn-catalog-card::before,
+body.furniture-page .furn-catalog-card::after{
+  content: none !important;
+  display: none !important;
+}
+body.furniture-page .furn-catalog-card img{
+  display: block !important;
+  flex: 0 0 auto !important;
+  width: 100% !important;
+  max-width: none !important;
+  height: auto !important;
+  min-height: 0 !important;
+  aspect-ratio: 864 / 378 !important;
+  object-fit: cover !important;
+  object-position: center center !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  transform: none !important;
+  transition: none !important;
+}
+body.furniture-page .furn-catalog-card:hover img,
+body.furniture-page .furn-catalog-card:focus-visible img{
+  transform: none !important;
+}
+body.furniture-page .furn-catalog-card-content{
+  position: relative !important;
+  inset: auto !important;
+  z-index: 2 !important;
+  display: grid !important;
+  grid-template-columns: 44px minmax(0, 1fr) 40px !important;
+  align-items: center !important;
+  gap: 14px !important;
+  width: 100% !important;
+  min-height: 92px !important;
+  box-sizing: border-box !important;
+  padding: 16px 18px !important;
+  background: linear-gradient(110deg, #0b3165 0%, #09264f 100%) !important;
+}
+body.furniture-page .furn-catalog-icon{
+  display: inline-grid !important;
+  place-items: center !important;
+  flex: none !important;
+  width: 42px !important;
+  height: 42px !important;
+  border: 1px solid rgba(255,255,255,.55) !important;
+  border-radius: 12px !important;
+  background: rgba(255,255,255,.12) !important;
+  color: #fff !important;
+  font-size: 1.35rem !important;
+  backdrop-filter: blur(5px);
+}
+body.furniture-page .furn-catalog-copy{
+  display: block !important;
+  min-width: 0 !important;
+  width: auto !important;
+  overflow: visible !important;
+}
+body.furniture-page .furn-catalog-copy strong{
+  display: block !important;
+  max-width: 100% !important;
+  margin: 0 0 5px !important;
+  overflow: visible !important;
+  color: #fff !important;
+  font-size: 1.12rem !important;
+  font-weight: 800 !important;
+  line-height: 1.22 !important;
+  white-space: normal !important;
+  overflow-wrap: normal !important;
+  word-break: normal !important;
+}
+body.furniture-page .furn-catalog-copy span{
+  display: block !important;
+  max-width: 100% !important;
+  overflow: visible !important;
+  color: rgba(255,255,255,.9) !important;
+  font-size: .88rem !important;
+  line-height: 1.38 !important;
+  white-space: normal !important;
+}
+body.furniture-page .furn-catalog-arrow{
+  position: relative !important;
+  inset: auto !important;
+  display: inline-grid !important;
+  place-items: center !important;
+  flex: none !important;
+  width: 38px !important;
+  height: 38px !important;
+  margin: 0 !important;
+  border-radius: 50% !important;
+  background: #fff !important;
+  color: #126bd1 !important;
+  font-size: 1.3rem !important;
+  transition: transform .2s ease;
+}
+body.furniture-page .furn-catalog-card:hover .furn-catalog-arrow{
+  transform: translateX(3px);
+}
+body.furniture-page .furn-catalog-note{
+  margin: 14px 0 0 !important;
+  padding: 0 8px;
+  color: #718198 !important;
+  text-align: center;
+  font-size: .8rem !important;
+  line-height: 1.45;
+}
+@media (max-width: 700px) {
+  body.furniture-page .furn-catalog{
+    padding: 28px 0 22px !important;
+  }
+  body.furniture-page .furn-catalog-grid{
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 18px !important;
+  }
+  body.furniture-page .furn-catalog-card{
+    border-radius: 18px !important;
+  }
+  body.furniture-page .furn-catalog-card img{
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 864 / 378 !important;
+  }
+  body.furniture-page .furn-catalog-card-content{
+    grid-template-columns: 40px minmax(0, 1fr) 36px !important;
+    gap: 11px !important;
+    min-height: 82px !important;
+    padding: 13px 14px !important;
+  }
+  body.furniture-page .furn-catalog-icon{
+    width: 38px !important;
+    height: 38px !important;
+    font-size: 1.2rem !important;
+  }
+  body.furniture-page .furn-catalog-copy strong{
+    font-size: 1rem !important;
+    line-height: 1.22 !important;
+  }
+  body.furniture-page .furn-catalog-copy span{
+    font-size: .82rem !important;
+    line-height: 1.34 !important;
+  }
+  body.furniture-page .furn-catalog-arrow{
+    width: 34px !important;
+    height: 34px !important;
+    font-size: 1.15rem !important;
+  }
+}
+@media (max-width: 360px) {
+  body.furniture-page .furn-catalog-card-content{
+    grid-template-columns: 36px minmax(0, 1fr) 32px !important;
+    gap: 9px !important;
+    padding: 12px !important;
+  }
+  body.furniture-page .furn-catalog-icon{ width: 34px !important; height: 34px !important; }
+  body.furniture-page .furn-catalog-copy strong{ font-size: .94rem !important; }
+  body.furniture-page .furn-catalog-copy span{ font-size: .76rem !important; }
+  body.furniture-page .furn-catalog-arrow{ width: 31px !important; height: 31px !important; }
+}
+
+
+
+/* ===== v6: каталожные фото без встроенных белых кантов + читабельный прайс на телефоне ===== */
+body.furniture-page .furn-catalog-card{
+  overflow: hidden !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: #0b2f61 !important;
+}
+body.furniture-page .furn-catalog-card img{
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  aspect-ratio: 814 / 358 !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: #0b2f61 !important;
+}
+@media (max-width: 700px) {
+  body.furniture-page .furn-catalog-card img{
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 814 / 358 !important;
+    object-fit: contain !important;
+  }
+}
+
+/* На узком экране каждая цена — отдельная понятная строка, без сжатой таблицы. */
+@media (max-width: 700px) {
+  body.furniture-page #price .table-wrap{
+    overflow: hidden !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    border: 1px solid #d8e5f3 !important;
+    border-radius: 14px !important;
+    background: #fff !important;
+  }
+  body.furniture-page #price table{
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    border-collapse: separate !important;
+    border-spacing: 0 !important;
+    table-layout: auto !important;
+  }
+  body.furniture-page #price thead{
+    display: none !important;
+  }
+  body.furniture-page #price tbody{
+    display: block !important;
+    width: 100% !important;
+  }
+  body.furniture-page #price tbody tr{
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) max-content !important;
+    align-items: center !important;
+    gap: 9px !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    padding: 11px 12px !important;
+    border: 0 !important;
+    border-bottom: 1px solid #e7eef7 !important;
+    background: #fff !important;
+  }
+  body.furniture-page #price tbody tr:nth-child(even){
+    background: #f5f9fe !important;
+  }
+  body.furniture-page #price tbody tr:last-child{
+    border-bottom: 0 !important;
+  }
+  body.furniture-page #price tbody td,
+body.furniture-page #price tbody tr:nth-child(even) td{
+    display: block !important;
+    width: auto !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+    color: #405670 !important;
+    text-align: left !important;
+    white-space: normal !important;
+    overflow-wrap: anywhere !important;
+    font-size: .88rem !important;
+    line-height: 1.38 !important;
+  }
+  body.furniture-page #price tbody td:first-child{
+    font-weight: 600 !important;
+  }
+  body.furniture-page #price tbody td:last-child{
+    justify-self: end !important;
+    max-width: 124px !important;
+    padding: 6px 9px !important;
+    border: 1px solid #c9def5 !important;
+    border-radius: 9px !important;
+    background: #edf6ff !important;
+    color: #0c5fb9 !important;
+    text-align: center !important;
+    white-space: normal !important;
+    overflow-wrap: normal !important;
+    font-size: .84rem !important;
+    font-weight: 900 !important;
+    line-height: 1.25 !important;
+  }
+  body.furniture-page #price > h3{
+    margin-top: 23px !important;
+    margin-bottom: 10px !important;
+    font-size: 1rem !important;
+    line-height: 1.32 !important;
+  }
+  body.furniture-page #price > h3:first-of-type{
+    margin-top: 22px !important;
+  }
+}
+
+
+
+
+/* Furniture page helpers: replaces the old inline style attributes. */
+body.furniture-page {
+  background: #f6f8fb;
+  color: #122a45;
+}
+body.furniture-page 
+body.furniture-page .furn-intro-copy {
+  max-width: 720px; margin: 14px auto 0; color: var(--muted);
+  font-size: 1rem; line-height: 1.6;
+}
+body.furniture-page .furn-intro-copy--wide {
+  max-width: 760px; line-height: 1.7;
+}
+body.furniture-page .furn-info-block {
+  max-width: 850px; margin: 28px auto 0; color: var(--muted); line-height: 1.75;
+}
+body.furniture-page .furn-info-block h3 { color: var(--text); }
+body.furniture-page .furn-note {
+  margin: 20px 0 0; color: var(--muted); font-size: .9rem; text-align: center;
+}
+body.furniture-page .furn-price-heading { margin-top: 36px; }
+body.furniture-page .furn-price-note {
+  margin: 24px 0 0; color: var(--muted); font-size: .9rem; text-align: center;
+}
+body.furniture-page .furn-price-more { margin-top: 28px; text-align: center; }
+body.furniture-page .furn-faq-grid {
+  display: grid; max-width: 900px; margin: 24px auto 0; gap: 18px;
+}
+body.furniture-page .furn-order-success {
+  display: none; margin-top: 16px; color: #d9430d; font-weight: 700; text-align: center;
+}
+body.furniture-page .metrika-pixel { position: absolute; left: -9999px; }
+body.furniture-page #services .card .furn-btn-details { margin-top: 12px; }
+body.furniture-page #services .card .furn-btn-order { margin-top: 10px; }
+body.furniture-page #services .card .furn-btn-order--auto { margin-top: auto; }
+body.furniture-page #price .table-wrap { max-width: 100%; }
+
+
+/* The same responsive blue header, lead form and deep-blue footer used on plumbing. */
+/* Plumbing page: blue lead form and footer to match the hero/catalog theme.
+   These overrides are scoped to this page and do not recolor the rest of the site. */
+.furniture-page section.cta {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(330px, .82fr);
+  align-items: center;
+  gap: clamp(24px, 4vw, 52px);
+  margin: 44px 0 56px;
+  padding: clamp(26px, 4vw, 48px);
+  border: 1px solid rgba(255,255,255,.16) !important;
+  border-radius: 28px;
+  color: #fff !important;
+  background: linear-gradient(118deg, #062957 0%, #0b4a9b 58%, #073875 100%) !important;
+  box-shadow: 0 20px 46px rgba(5, 43, 91, .18);
+}
+
+.furniture-page section.cta > div:first-child {
+  min-width: 0;
+  align-self: center;
+}
+
+.furniture-page section.cta h2 {
+  max-width: 650px;
+  margin: 0 0 14px;
+  color: #fff !important;
+  font-family: "Unbounded", "Manrope", sans-serif;
+  font-size: clamp(1.55rem, 2.45vw, 2.25rem);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -.035em;
+}
+
+.furniture-page section.cta > div:first-child > p {
+  max-width: 650px;
+  margin: 0 0 22px;
+  color: #ffad46 !important;
+  font-size: clamp(1rem, 1.45vw, 1.2rem);
+  font-weight: 800;
+  line-height: 1.55;
+}
+
+.furniture-page section.cta .cta-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.furniture-page section.cta .cta-list li {
+  display: flex;
+  min-width: 0;
+  align-items: flex-start;
+  gap: 9px;
+  color: #f5f8ff !important;
+  font-size: .86rem;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+.furniture-page section.cta .cta-list .ui-icon {
+  flex: 0 0 auto;
+  margin-top: 1px;
+  color: #ff9a32 !important;
+  font-size: 1.25rem;
+}
+
+.furniture-page section.cta .form-card {
+  width: 100%;
+  max-width: 510px;
+  justify-self: end;
+  padding: clamp(20px, 2.5vw, 30px);
+  border: 1px solid #dfe8f3 !important;
+  border-radius: 22px;
+  color: #17314f !important;
+  background: #fff !important;
+  box-shadow: 0 14px 36px rgba(0, 15, 40, .18);
+}
+
+.furniture-page section.cta .form-card h3 {
+  margin: 0 0 18px;
+  color: #102f59 !important;
+  font-size: 1.25rem;
+  font-weight: 800;
+}
+
+.furniture-page section.cta .form-card label,
+.furniture-page section.cta .form-card .consent {
+  color: #314760 !important;
+}
+
+.furniture-page section.cta .form-card input[type="text"],
+.furniture-page section.cta .form-card input[type="tel"] {
+  width: 100%;
+  min-height: 46px;
+  border: 1px solid #d7e1ed !important;
+  border-radius: 10px;
+  color: #1d344e !important;
+  background: #fbfdff !important;
+  box-shadow: inset 0 1px 2px rgba(14, 43, 75, .04);
+}
+
+.furniture-page section.cta .form-card input:focus {
+  border-color: #3987d6 !important;
+  outline: 3px solid rgba(45, 132, 218, .14);
+}
+
+.furniture-page section.cta .form-card .consent a,
+.furniture-page section.cta .form-card .note a {
+  color: #176bc0 !important;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.furniture-page section.cta .form-card .btn-accent,
+.furniture-page section.cta .form-card .submit {
+  width: 100%;
+  min-height: 48px;
+  border: 0 !important;
+  border-radius: 12px;
+  color: #fff !important;
+  background: linear-gradient(135deg, #ff8a24, #ed681c) !important;
+  box-shadow: 0 8px 18px rgba(236, 104, 28, .22);
+}
+
+.furniture-page section.cta .form-card .note {
+  color: #718096 !important;
+}
+
+/* Deep-blue footer: only the plumbing page gets this palette. */
+.furniture-page footer.site-footer {
+  border-top: 1px solid rgba(255,255,255,.12);
+  border-radius: 24px 24px 0 0;
+  color: #eaf2fc !important;
+  background: linear-gradient(125deg, #062957 0%, #0a3f82 58%, #062b5b 100%) !important;
+  box-shadow: 0 -12px 34px rgba(7, 42, 86, .08);
+}
+
+.furniture-page footer.site-footer .footer-brand,
+.furniture-page footer.site-footer .footer-brand > span:last-child,
+.furniture-page footer.site-footer .footer-brand .footer-mark {
+  color: #fff !important;
+}
+
+.furniture-page footer.site-footer .footer-mark {
+  background: #1263b7 !important;
+}
+
+.furniture-page footer.site-footer .footer-about p,
+.furniture-page footer.site-footer .footer-hours,
+.furniture-page footer.site-footer .footer-copy,
+.furniture-page footer.site-footer .footer-legal,
+.furniture-page footer.site-footer .footer-legal span {
+  color: rgba(235, 243, 253, .78) !important;
+}
+
+.furniture-page footer.site-footer .footer-col h2 {
+  color: #fff !important;
+}
+
+.furniture-page footer.site-footer .footer-col a,
+.furniture-page footer.site-footer .footer-contact a {
+  color: rgba(244, 248, 255, .9) !important;
+}
+
+.furniture-page footer.site-footer .footer-col a:hover,
+.furniture-page footer.site-footer .footer-contact a:hover,
+.furniture-page footer.site-footer .footer-review-link {
+  color: #ffad46 !important;
+}
+
+.furniture-page footer.site-footer .footer-contact .ui-icon {
+  color: #ff9a32 !important;
+}
+
+.furniture-page footer.site-footer .footer-bottom {
+  border-top: 1px solid rgba(255,255,255,.18);
+}
+
+.furniture-page footer.site-footer .footer-legal a {
+  color: #c9e0fa !important;
+}
+
+@media (max-width: 900px) {
+  .furniture-page section.cta {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .furniture-page section.cta .form-card {
+    max-width: 620px;
+    justify-self: stretch;
+  }
+}
+
+@media (max-width: 700px) {
+  .furniture-page section.cta {
+    gap: 20px;
+    margin: 30px 0 38px;
+    padding: 23px 17px;
+    border-radius: 20px;
+  }
+
+  .furniture-page section.cta h2 {
+    font-size: 1.45rem;
+  }
+
+  .furniture-page section.cta .cta-list {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .furniture-page section.cta .form-card {
+    padding: 19px 16px;
+    border-radius: 17px;
+  }
+
+  .furniture-page footer.site-footer {
+    border-radius: 18px 18px 0 0;
+  }
+}
+
+/* Header polish for the plumbing page: brand-blue navigation, orange call button,
+   blue messenger marks and an animated green availability pill. Scoped to this page. */
+.furniture-page .plumbing-hero h1,
+.furniture-page .plumbing-hero h1 * {
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+  background: none !important;
+  text-shadow: 0 2px 10px rgba(0, 20, 52, .18);
+}
+
+.furniture-page .site-header .brand-logo {
+  color: #fff !important;
+  background: linear-gradient(145deg, #1478df 0%, #07428f 100%) !important;
+  box-shadow: 0 7px 16px rgba(8, 77, 157, .2);
+}
+
+.furniture-page .site-header .brand-logo span {
+  color: #ff9a32 !important;
+  -webkit-text-fill-color: #ff9a32 !important;
+}
+
+.furniture-page .site-header .header-promise {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 36px;
+  padding: 7px 14px;
+  border: 1px solid #c8ecd6;
+  border-radius: 999px;
+  color: #176b43 !important;
+  background: #eaf9f0 !important;
+  box-shadow: 0 4px 12px rgba(22, 126, 73, .08);
+  animation: plumbing-promise-glow 2.6s ease-in-out infinite;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.furniture-page .site-header .header-promise .status-dot {
+  position: relative;
+  width: 9px;
+  height: 9px;
+  flex: 0 0 9px;
+  border-radius: 50%;
+  background: #20b66a !important;
+  box-shadow: 0 0 0 3px rgba(32, 182, 106, .14);
+  animation: plumbing-status-pulse 1.8s ease-in-out infinite;
+}
+
+.furniture-page .site-header .header-promise > i {
+  display: inline-block;
+  width: 4px;
+  height: 4px;
+  flex: 0 0 4px;
+  margin: 0 1px;
+  border-radius: 50%;
+  background: #48a875 !important;
+  opacity: .8;
+}
+
+@keyframes plumbing-promise-glow {
+  0%, 100% { border-color: #c8ecd6; box-shadow: 0 4px 12px rgba(22, 126, 73, .08); }
+  50% { border-color: #9bdcb5; box-shadow: 0 0 0 4px rgba(32, 182, 106, .08), 0 7px 18px rgba(22, 126, 73, .13); }
+}
+
+@keyframes plumbing-status-pulse {
+  0%, 100% { box-shadow: 0 0 0 3px rgba(32, 182, 106, .14), 0 0 0 0 rgba(32, 182, 106, 0); }
+  50% { box-shadow: 0 0 0 5px rgba(32, 182, 106, .12), 0 0 0 8px rgba(32, 182, 106, .08); }
+}
+
+.furniture-page .site-header .header-phone {
+  color: #fff !important;
+  background: linear-gradient(135deg, #ff922b 0%, #ed681c 100%) !important;
+  border: 1px solid #e86c20 !important;
+  box-shadow: 0 8px 18px rgba(226, 100, 25, .22);
+}
+
+.furniture-page .site-header .header-phone .ui-icon,
+.furniture-page .site-header .header-phone span {
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+}
+
+.furniture-page .site-header .header-phone:hover {
+  background: linear-gradient(135deg, #f47e1e 0%, #d95612 100%) !important;
+  transform: translateY(-1px);
+}
+
+.furniture-page .site-header .header-social {
+  border: 1px solid transparent;
+  font-weight: 800;
+}
+
+.furniture-page .site-header .header-vk {
+  color: #0756a9 !important;
+  background: #eaf3ff !important;
+  border-color: #d3e6ff !important;
+}
+
+.furniture-page .site-header .header-vk .ui-icon {
+  display: inline-flex;
+  width: 23px;
+  height: 23px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  color: #fff !important;
+  background: #0077ff !important;
+  font-size: 15px;
+}
+
+.furniture-page .site-header .header-max {
+  color: #5630b5 !important;
+  background: #f1edff !important;
+  border-color: #e2d9ff !important;
+}
+
+.furniture-page .site-header .header-max .ui-icon {
+  display: inline-flex;
+  width: 23px;
+  height: 23px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 7px;
+  color: #fff !important;
+  background: #7650df !important;
+  font-size: 14px;
+}
+
+/* Replace the inherited beige active service tab with the site's blue accent. */
+.furniture-page .site-header .nav-links > li.has-dropdown > a,
+.furniture-page .site-header .nav-links > li.has-dropdown > a[aria-expanded="true"] {
+  color: #fff !important;
+  background: linear-gradient(135deg, #1679e8 0%, #0755b5 100%) !important;
+  border-color: transparent !important;
+  box-shadow: 0 5px 13px rgba(9, 91, 190, .18);
+}
+
+.furniture-page .site-header .nav-links > li.has-dropdown > a .ui-icon {
+  color: #fff !important;
+}
+
+.furniture-page .site-header .nav-links > li:not(.has-dropdown) > a:hover,
+.furniture-page .site-header .nav-links > li:not(.has-dropdown) > a:focus-visible {
+  color: #075bb9 !important;
+  background: #edf5ff !important;
+}
+
+@media (max-width: 900px) {
+  .furniture-page .site-header .header-promise {
+    min-height: 32px;
+    padding: 6px 10px;
+    font-size: .78rem;
+  }
+}
+
+@media (max-width: 700px) {
+  .furniture-page .site-header .header-promise {
+    max-width: 100%;
+    min-height: 30px;
+    padding: 5px 9px;
+    gap: 7px;
+    font-size: .72rem;
+    white-space: normal;
+  }
+
+  .furniture-page .site-header .header-phone {
+    background: linear-gradient(135deg, #ff922b 0%, #ed681c 100%) !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .furniture-page .site-header .header-promise,
+  .furniture-page .site-header .header-promise .status-dot {
+    animation: none;
+  }
+}
+
+
+/* v4: responsive header/navigation and stronger messenger marks. */
+.furniture-page .site-header .header-social {
+  min-height: 42px;
+  padding: 7px 13px;
+  gap: 9px;
+  border-radius: 12px;
+  font-size: .88rem;
+  line-height: 1;
+  box-shadow: 0 5px 13px rgba(13, 47, 91, .08);
+  transition: transform .18s ease, box-shadow .18s ease, background-color .18s ease;
+}
+
+.furniture-page .site-header .header-social:hover,
+.furniture-page .site-header .header-social:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(13, 47, 91, .16);
+}
+
+.furniture-page .site-header .header-vk {
+  color: #fff !important;
+  background: #0876e8 !important;
+  border-color: #0876e8 !important;
+}
+
+.furniture-page .site-header .header-vk .ui-icon {
+  width: 27px;
+  height: 27px;
+  border-radius: 7px;
+  color: #0876e8 !important;
+  background: #fff !important;
+  font-size: 19px;
+  line-height: 1;
+}
+
+.furniture-page .site-header .header-max {
+  color: #fff !important;
+  background: #6546d6 !important;
+  border-color: #6546d6 !important;
+}
+
+.furniture-page .site-header .header-max .ui-icon {
+  width: 27px;
+  height: 27px;
+  border-radius: 7px;
+  color: #6546d6 !important;
+  background: #fff !important;
+  font-size: 17px;
+  line-height: 1;
+}
+
+/* Desktop navigation is neutral by default; blue appears on hover, focus or open. */
+@media (min-width: 801px) {
+  .furniture-page .site-header .nav-links > li > a,
+  .furniture-page .site-header .nav-links > li.has-dropdown > a,
+  .furniture-page .site-header .nav-links > li.has-dropdown > a[aria-expanded="false"] {
+    color: #1b3552 !important;
+    background: transparent !important;
+    border-color: transparent !important;
+    box-shadow: none !important;
+    transition: color .18s ease, background-color .18s ease, box-shadow .18s ease;
+  }
+
+  .furniture-page .site-header .nav-links > li > a:hover,
+  .furniture-page .site-header .nav-links > li > a:focus-visible,
+  .furniture-page .site-header .nav-links > li.has-dropdown > a[aria-expanded="true"] {
+    color: #fff !important;
+    background: linear-gradient(135deg, #1679e8 0%, #0755b5 100%) !important;
+    border-color: transparent !important;
+    box-shadow: 0 5px 14px rgba(9, 91, 190, .2) !important;
+    outline: none;
+  }
+
+  .furniture-page .site-header .nav-links > li > a:hover .ui-icon,
+  .furniture-page .site-header .nav-links > li > a:focus-visible .ui-icon {
+    color: #fff !important;
+  }
+
+  .furniture-page .site-header .nav-mobile-phone,
+  .furniture-page .site-header .nav-mobile-socials {
+    display: none !important;
+  }
+}
+
+/* Tablet and phone header: keep the brand, call action and menu on one line. */
+@media (max-width: 800px) {
+  .furniture-page .site-header .container {
+    width: 100%;
+    max-width: none;
+    padding-right: 14px;
+    padding-left: 14px;
+  }
+
+  .furniture-page .site-header .header-main {
+    display: flex !important;
+    width: 100%;
+    min-width: 0;
+    flex-wrap: nowrap !important;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding-top: 9px;
+    padding-bottom: 9px;
+  }
+
+  .furniture-page .site-header .brand {
+    display: flex;
+    min-width: 0;
+    flex: 1 1 auto;
+    align-items: center;
+    gap: 9px;
+  }
+
+  .furniture-page .site-header .brand-logo {
+    width: 42px !important;
+    height: 42px !important;
+    min-width: 42px;
+    flex: 0 0 42px;
+    font-size: 19px !important;
+    border-radius: 12px !important;
+  }
+
+  .furniture-page .site-header .brand-text {
+    min-width: 0;
+  }
+
+  .furniture-page .site-header .brand-name {
+    font-size: 16px !important;
+    line-height: 1.1;
+    white-space: nowrap;
+  }
+
+  .furniture-page .site-header .brand-sub {
+    display: block;
+    max-width: 100%;
+    overflow: hidden;
+    font-size: 8px !important;
+    line-height: 1.25;
+    letter-spacing: .045em;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .furniture-page .site-header .header-promise {
+    display: none !important;
+  }
+
+  .furniture-page .site-header .header-actions {
+    display: flex !important;
+    min-width: 0;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 7px;
+    margin-left: auto;
+  }
+
+  .furniture-page .site-header .header-actions .header-social {
+    display: none !important;
+  }
+
+  .furniture-page .site-header .header-phone {
+    display: inline-flex !important;
+    width: 42px;
+    min-width: 42px;
+    height: 42px;
+    min-height: 42px;
+    align-items: center;
+    justify-content: center;
+    padding: 0 !important;
+    border-radius: 12px !important;
+  }
+
+  .furniture-page .site-header .header-phone span {
+    display: none !important;
+  }
+
+  .furniture-page .site-header .header-phone .ui-icon {
+    margin: 0 !important;
+    font-size: 18px;
+  }
+
+  .furniture-page .site-header .burger {
+    display: inline-flex !important;
+    width: 42px;
+    min-width: 42px;
+    height: 42px;
+    align-items: center;
+    justify-content: center;
+    padding: 0 !important;
+    border: 1px solid #cfe0f3 !important;
+    border-radius: 12px !important;
+    color: #075bb9 !important;
+    background: #edf5ff !important;
+    box-shadow: none !important;
+    font-size: 21px;
+  }
+
+  .furniture-page .site-header .nav {
+    display: none !important;
+    width: 100%;
+    margin: 0 0 10px;
+    padding: 8px 0 13px;
+    border-top: 1px solid #e2ebf5;
+    background: #fff;
+  }
+
+  .furniture-page .site-header .nav.open {
+    display: block !important;
+  }
+
+  .furniture-page .site-header .nav-links {
+    display: flex !important;
+    width: 100%;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 4px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .furniture-page .site-header .nav-links > li {
+    display: block;
+    width: 100%;
+    margin: 0;
+  }
+
+  .furniture-page .site-header .nav-links > li > a {
+    display: flex !important;
+    min-height: 43px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 13px !important;
+    border: 1px solid transparent !important;
+    border-radius: 10px !important;
+    color: #173452 !important;
+    background: transparent !important;
+    font-size: .96rem;
+    font-weight: 700;
+  }
+
+  .furniture-page .site-header .nav-links > li > a:active,
+  .furniture-page .site-header .nav-links > li > a:focus-visible,
+  .furniture-page .site-header .nav-links > li.has-dropdown.open > a {
+    color: #fff !important;
+    background: #0968cb !important;
+    border-color: #0968cb !important;
+  }
+
+  .furniture-page .site-header .nav-links > li.has-dropdown > a .ui-icon {
+    color: inherit !important;
+  }
+
+  .furniture-page .site-header .dropdown {
+    position: static !important;
+    display: none;
+    width: auto !important;
+    min-width: 0 !important;
+    margin: 3px 0 7px 12px !important;
+    padding: 6px !important;
+    border: 1px solid #dce8f5 !important;
+    border-radius: 12px !important;
+    background: #f5f9fe !important;
+    box-shadow: none !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+  }
+
+  .furniture-page .site-header .nav-links > li.has-dropdown.open > .dropdown {
+    display: block !important;
+  }
+
+  .furniture-page .site-header .dropdown a {
+    display: block;
+    padding: 10px 11px !important;
+    border-radius: 8px;
+    color: #1b3552 !important;
+    background: transparent !important;
+    font-size: .9rem;
+  }
+
+  .furniture-page .site-header .dropdown a:hover,
+  .furniture-page .site-header .dropdown a:focus-visible {
+    color: #075bb9 !important;
+    background: #e4f0ff !important;
+  }
+
+  .furniture-page .site-header .nav-mobile-phone,
+  .furniture-page .site-header .nav-mobile-socials {
+    display: block !important;
+    margin-top: 7px !important;
+  }
+
+  .furniture-page .site-header .nav-mobile-phone > a {
+    color: #fff !important;
+    background: linear-gradient(135deg, #ff922b, #ed681c) !important;
+  }
+
+  .furniture-page .site-header .nav-mobile-socials__inner {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+    padding: 5px 0 0;
+  }
+
+  .furniture-page .site-header .nav-mobile-messenger {
+    display: flex;
+    min-height: 44px;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 9px 10px;
+    border-radius: 11px;
+    color: #fff !important;
+    font-size: .88rem;
+    font-weight: 800;
+    text-decoration: none;
+  }
+
+  .furniture-page .site-header .nav-mobile-messenger--vk {
+    background: #0876e8 !important;
+  }
+
+  .furniture-page .site-header .nav-mobile-messenger--max {
+    background: #6546d6 !important;
+  }
+
+  .furniture-page .site-header .nav-mobile-messenger .ui-icon {
+    color: #fff !important;
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 380px) {
+  .furniture-page .site-header .container {
+    padding-right: 10px;
+    padding-left: 10px;
+  }
+
+  .furniture-page .site-header .brand-sub {
+    display: none !important;
+  }
+
+  .furniture-page .site-header .brand-name {
+    font-size: 15px !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .furniture-page .site-header .header-social,
+  .furniture-page .site-header .nav-links > li > a {
+    transition: none !important;
+  }
+}
+
+
+/* ===== Furniture page polish v2: compact contact controls + cool neutral background =====
+   Scoped only to the furniture page. Plumbing page and global site styles are untouched. */
+body.page-inner.furniture-page {
+  background-color: #f3f7fc !important;
+  background-image: linear-gradient(180deg, #f8fbff 0%, #f0f6fd 46%, #f8fbff 100%) !important;
+}
+
+body.page-inner.furniture-page #main-content {
+  background: transparent !important;
+}
+
+@media (min-width: 801px) {
+  .furniture-page .site-header .header-actions {
+    gap: 7px !important;
+  }
+
+  .furniture-page .site-header .header-social {
+    min-height: 38px !important;
+    height: 38px !important;
+    padding: 5px 9px !important;
+    gap: 7px !important;
+    border-radius: 10px !important;
+    font-size: .78rem !important;
+    line-height: 1 !important;
+    box-shadow: 0 3px 9px rgba(13, 47, 91, .07) !important;
+  }
+
+  .furniture-page .site-header .header-vk .ui-icon,
+  .furniture-page .site-header .header-max .ui-icon {
+    width: 21px !important;
+    height: 21px !important;
+    flex: 0 0 21px !important;
+    font-size: 15px !important;
+    border-radius: 6px !important;
+  }
+
+  .furniture-page .site-header .header-phone {
+    min-height: 38px !important;
+    height: 38px !important;
+    padding: 0 11px !important;
+    gap: 7px !important;
+    border-radius: 10px !important;
+    font-size: .79rem !important;
+    line-height: 1 !important;
+    box-shadow: 0 5px 12px rgba(226, 100, 25, .16) !important;
+  }
+
+  .furniture-page .site-header .header-phone .ui-icon {
+    margin: 0 !important;
+    font-size: 15px !important;
+  }
+
+  .furniture-page .site-header .header-promise {
+    min-height: 34px !important;
+    padding: 5px 10px !important;
+    gap: 7px !important;
+    font-size: .74rem !important;
+  }
+}
+
+/* Keep the phone controls comfortably tappable on mobile. */
+@media (max-width: 800px) {
+  .furniture-page .site-header .header-actions {
+    gap: 6px !important;
+  }
+
+  .furniture-page .site-header .header-phone,
+  .furniture-page .site-header .burger {
+    width: 40px !important;
+    min-width: 40px !important;
+    height: 40px !important;
+    min-height: 40px !important;
+  }
+}
+
+
+/* ===== Unified service pages v3: compact furniture catalog + shared header sizing ===== */
+
+/* Furniture catalogue: four compact tiles on desktop, full-width photos without internal gaps. */
+body.furniture-page .furn-catalog {
+  padding: 28px 0 24px !important;
+}
+
+body.furniture-page .furn-catalog-head {
+  margin-bottom: 18px !important;
+}
+
+body.furniture-page .furn-catalog-grid {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 14px !important;
+  align-items: stretch !important;
+}
+
+body.furniture-page .furn-catalog-card {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  justify-content: flex-start !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  height: auto !important;
+  min-height: 0 !important;
+  aspect-ratio: auto !important;
+  gap: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  overflow: hidden !important;
+  border: 0 !important;
+  border-radius: 15px !important;
+  background: #0b2f61 !important;
+  box-shadow: 0 7px 18px rgba(8, 39, 82, .12) !important;
+}
+
+body.furniture-page .furn-catalog-card::before,
+body.furniture-page .furn-catalog-card::after {
+  display: none !important;
+  content: none !important;
+}
+
+body.furniture-page .furn-catalog-card > img {
+  display: block !important;
+  flex: 0 0 auto !important;
+  align-self: stretch !important;
+  width: 100% !important;
+  max-width: none !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  aspect-ratio: auto !important;
+  object-fit: contain !important;
+  object-position: center center !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: #0b2f61 !important;
+  transform: none !important;
+}
+
+body.furniture-page .furn-catalog-card-content {
+  position: relative !important;
+  inset: auto !important;
+  z-index: 2 !important;
+  display: grid !important;
+  grid-template-columns: 32px minmax(0, 1fr) 28px !important;
+  align-items: center !important;
+  gap: 8px !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  min-height: 68px !important;
+  box-sizing: border-box !important;
+  padding: 10px 11px !important;
+  background: linear-gradient(110deg, #0b3165 0%, #09264f 100%) !important;
+}
+
+body.furniture-page .furn-catalog-icon {
+  width: 31px !important;
+  height: 31px !important;
+  flex: 0 0 31px !important;
+  border-radius: 9px !important;
+  font-size: 1.02rem !important;
+}
+
+body.furniture-page .furn-catalog-copy {
+  display: block !important;
+  min-width: 0 !important;
+  width: auto !important;
+  overflow: hidden !important;
+}
+
+body.furniture-page .furn-catalog-copy strong {
+  display: block !important;
+  margin: 0 0 3px !important;
+  color: #fff !important;
+  font-size: .84rem !important;
+  line-height: 1.2 !important;
+  font-weight: 800 !important;
+  overflow-wrap: normal !important;
+  word-break: normal !important;
+}
+
+body.furniture-page .furn-catalog-copy span {
+  display: block !important;
+  color: rgba(255,255,255,.9) !important;
+  font-size: .68rem !important;
+  line-height: 1.28 !important;
+}
+
+body.furniture-page .furn-catalog-arrow {
+  position: relative !important;
+  inset: auto !important;
+  display: inline-grid !important;
+  place-items: center !important;
+  width: 28px !important;
+  height: 28px !important;
+  flex: 0 0 28px !important;
+  margin: 0 !important;
+  border-radius: 50% !important;
+  background: #fff !important;
+  color: #126bd1 !important;
+  font-size: 1rem !important;
+}
+
+body.furniture-page .furn-catalog-note {
+  margin: 10px 0 0 !important;
+  padding: 0 8px !important;
+  font-size: .74rem !important;
+  line-height: 1.4 !important;
+}
+
+@media (max-width: 1100px) {
+  body.furniture-page .furn-catalog-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 16px !important;
+  }
+  body.furniture-page .furn-catalog-card-content {
+    min-height: 74px !important;
+  }
+  body.furniture-page .furn-catalog-copy strong {
+    font-size: .96rem !important;
+  }
+  body.furniture-page .furn-catalog-copy span {
+    font-size: .78rem !important;
+  }
+}
+
+@media (max-width: 700px) {
+  body.furniture-page .furn-catalog {
+    padding: 24px 0 20px !important;
+  }
+  body.furniture-page .furn-catalog-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 13px !important;
+  }
+  body.furniture-page .furn-catalog-card {
+    border-radius: 16px !important;
+  }
+  body.furniture-page .furn-catalog-card-content {
+    grid-template-columns: 36px minmax(0, 1fr) 32px !important;
+    gap: 9px !important;
+    min-height: 76px !important;
+    padding: 11px 12px !important;
+  }
+  body.furniture-page .furn-catalog-icon {
+    width: 35px !important;
+    height: 35px !important;
+    flex-basis: 35px !important;
+    font-size: 1.12rem !important;
+  }
+  body.furniture-page .furn-catalog-copy strong {
+    font-size: .98rem !important;
+    line-height: 1.22 !important;
+  }
+  body.furniture-page .furn-catalog-copy span {
+    font-size: .78rem !important;
+    line-height: 1.32 !important;
+  }
+  body.furniture-page .furn-catalog-arrow {
+    width: 32px !important;
+    height: 32px !important;
+    flex-basis: 32px !important;
+  }
+}
+
+/* Plumbing messenger and phone controls now match the compact furniture header. */
+@media (min-width: 801px) {
+  .plumbing-page .site-header .header-actions {
+    gap: 7px !important;
+  }
+  .plumbing-page .site-header .header-social {
+    min-height: 38px !important;
+    height: 38px !important;
+    padding: 5px 9px !important;
+    gap: 7px !important;
+    border-radius: 10px !important;
+    font-size: .78rem !important;
+    line-height: 1 !important;
+    box-shadow: 0 3px 9px rgba(13, 47, 91, .07) !important;
+  }
+  .plumbing-page .site-header .header-vk .ui-icon,
+  .plumbing-page .site-header .header-max .ui-icon {
+    width: 21px !important;
+    height: 21px !important;
+    min-width: 21px !important;
+    flex: 0 0 21px !important;
+    font-size: 15px !important;
+    border-radius: 6px !important;
+  }
+  .plumbing-page .site-header .header-phone {
+    min-height: 38px !important;
+    height: 38px !important;
+    padding: 0 11px !important;
+    gap: 7px !important;
+    border-radius: 10px !important;
+    font-size: .79rem !important;
+    line-height: 1 !important;
+  }
+  .plumbing-page .site-header .header-phone .ui-icon {
+    margin: 0 !important;
+    font-size: 15px !important;
+  }
+}
+
+@media (max-width: 800px) {
+  .plumbing-page .site-header .nav-mobile-messenger {
+    min-height: 44px !important;
+    padding: 9px 10px !important;
+    gap: 8px !important;
+    border-radius: 11px !important;
+    font-size: .88rem !important;
+  }
+  .plumbing-page .site-header .nav-mobile-messenger .ui-icon {
+    font-size: 20px !important;
+  }
+}
+
+/* ===== Furniture service refinements v4: compact service cards, blue hover, uniform CTA, edge-to-edge catalogue photos ===== */
+
+/* Keep these rules scoped to the furniture page. The plumbing page keeps its own styling. */
+body.furniture-page #services .services-grid {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  grid-auto-rows: 1fr;
+  align-items: stretch !important;
+  gap: 14px !important;
+  margin-top: 20px !important;
+}
+
+body.furniture-page #services .card {
+  display: flex !important;
+  min-width: 0 !important;
+  height: 100%;
+  border: 1px solid #d6e5f5 !important;
+  border-radius: 16px !important;
+  background: #fff !important;
+  box-shadow: 0 6px 18px rgba(11, 55, 107, .065) !important;
+  transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease !important;
+}
+
+body.furniture-page #services .card:hover,
+body.furniture-page #services .card:focus-within {
+  border-color: #1680e8 !important;
+  box-shadow: 0 12px 26px rgba(17, 107, 199, .16) !important;
+  transform: translateY(-3px);
+}
+
+body.furniture-page #services .card-body {
+  display: flex !important;
+  flex: 1 1 auto !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  min-width: 0 !important;
+  height: 100% !important;
+  padding: 18px !important;
+}
+
+body.furniture-page #services .card-icon {
+  width: 42px !important;
+  height: 42px !important;
+  margin-bottom: 11px !important;
+  border: 1px solid #cfe2f8 !important;
+  border-radius: 12px !important;
+  background: #eaf4ff !important;
+  color: #126bd1 !important;
+  transition: color .2s ease, background .2s ease, border-color .2s ease !important;
+}
+
+body.furniture-page #services .card:hover .card-icon,
+body.furniture-page #services .card:focus-within .card-icon {
+  border-color: #126bd1 !important;
+  background: #126bd1 !important;
+  color: #fff !important;
+}
+
+body.furniture-page #services .card h3 {
+  min-height: 2.5em;
+  margin: 0 0 9px !important;
+  color: #12355f !important;
+  font-size: 1rem !important;
+  line-height: 1.25 !important;
+}
+
+body.furniture-page #services .card-list {
+  flex: 1 1 auto !important;
+  margin: 0 0 13px !important;
+  padding-left: 17px !important;
+  color: #50627a !important;
+  font-size: .84rem !important;
+  line-height: 1.43 !important;
+}
+
+body.furniture-page #services .card-list li {
+  margin: 6px 0 !important;
+}
+
+body.furniture-page #services .card-price {
+  align-self: flex-start !important;
+  margin: auto 0 11px !important;
+  min-height: 31px !important;
+  padding: 5px 10px !important;
+  border: 1px solid #c9def5 !important;
+  border-radius: 9px !important;
+  background: #edf6ff !important;
+  color: #0c5bb2 !important;
+  font-size: .88rem !important;
+  font-weight: 900 !important;
+}
+
+/* Detail links remain secondary blue-outline buttons. */
+body.furniture-page #services .card a.furn-btn-details {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 100% !important;
+  min-height: 40px !important;
+  margin: 0 0 8px !important;
+  padding: 8px 10px !important;
+  border: 1px solid #9fc5ec !important;
+  border-radius: 10px !important;
+  background: #f5faff !important;
+  color: #145da9 !important;
+  font-size: .83rem !important;
+  font-weight: 800 !important;
+  text-decoration: none !important;
+}
+
+body.furniture-page #services .card a.furn-btn-details:hover,
+body.furniture-page #services .card a.furn-btn-details:focus-visible {
+  border-color: #126bd1 !important;
+  background: #e8f3ff !important;
+  color: #0755b5 !important;
+}
+
+/* All order buttons use exactly one orange treatment, regardless of old btn-primary/outline classes. */
+body.furniture-page #services .card a.furn-btn-order,
+body.furniture-page #services .card a.btn[href="#form"] {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 100% !important;
+  min-height: 43px !important;
+  margin: 0 !important;
+  padding: 10px 12px !important;
+  border: 1px solid #f17b20 !important;
+  border-radius: 10px !important;
+  background: linear-gradient(135deg, #ff9824 0%, #f16b18 100%) !important;
+  color: #fff !important;
+  box-shadow: 0 6px 16px rgba(241, 107, 24, .24) !important;
+  font-size: .88rem !important;
+  font-weight: 850 !important;
+  text-decoration: none !important;
+  transition: transform .18s ease, box-shadow .18s ease, filter .18s ease !important;
+}
+
+body.furniture-page #services .card a.furn-btn-order:hover,
+body.furniture-page #services .card a.furn-btn-order:focus-visible,
+body.furniture-page #services .card a.btn[href="#form"]:hover,
+body.furniture-page #services .card a.btn[href="#form"]:focus-visible {
+  border-color: #dc5d0e !important;
+  background: linear-gradient(135deg, #ffab35 0%, #ef650d 100%) !important;
+  color: #fff !important;
+  box-shadow: 0 9px 22px rgba(241, 107, 24, .34) !important;
+  filter: saturate(1.08);
+  transform: translateY(-2px);
+}
+
+/* Blue hover/focus state for the service navigation and its dropdown items. */
+@media (min-width: 801px) {
+  body.furniture-page .site-header .nav-links > li > a:hover,
+  body.furniture-page .site-header .nav-links > li > a:focus-visible,
+  body.furniture-page .site-header .nav-links > li.has-dropdown > a[aria-expanded="true"] {
+    color: #fff !important;
+    background: linear-gradient(135deg, #1679e8 0%, #0755b5 100%) !important;
+    border-color: transparent !important;
+    box-shadow: 0 5px 14px rgba(9, 91, 190, .2) !important;
+  }
+
+  body.furniture-page .site-header .dropdown a:hover,
+  body.furniture-page .site-header .dropdown a:focus-visible {
+    color: #fff !important;
+    background: #126bd1 !important;
+  }
+}
+
+/* Four product photos share one ratio, touch the card edges, and are centered without white gutters. */
+body.furniture-page .furn-catalog-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 14px !important;
+  align-items: stretch !important;
+}
+
+body.furniture-page .furn-catalog-card {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  justify-content: flex-start !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  height: auto !important;
+  min-height: 0 !important;
+  gap: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  overflow: hidden !important;
+  border: 0 !important;
+  border-radius: 15px !important;
+  background: #0b2f61 !important;
+  line-height: 0 !important;
+  box-shadow: 0 7px 18px rgba(8, 39, 82, .12) !important;
+}
+
+body.furniture-page .furn-catalog-card::before,
+body.furniture-page .furn-catalog-card::after {
+  display: none !important;
+  content: none !important;
+}
+
+body.furniture-page .furn-catalog-card > img {
+  display: block !important;
+  flex: 0 0 auto !important;
+  align-self: stretch !important;
+  width: 100% !important;
+  max-width: none !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  aspect-ratio: 814 / 358 !important;
+  object-fit: cover !important;
+  object-position: center center !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: #dce8f6 !important;
+  transform: none !important;
+  transition: none !important;
+}
+
+body.furniture-page .furn-catalog-card:hover > img,
+body.furniture-page .furn-catalog-card:focus-visible > img {
+  transform: none !important;
+}
+
+body.furniture-page .furn-catalog-card-content {
+  position: relative !important;
+  inset: auto !important;
+  z-index: 2 !important;
+  display: grid !important;
+  grid-template-columns: 32px minmax(0, 1fr) 28px !important;
+  align-items: center !important;
+  gap: 8px !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  min-height: 68px !important;
+  box-sizing: border-box !important;
+  padding: 10px 11px !important;
+  line-height: 1.25 !important;
+  background: linear-gradient(110deg, #0b3165 0%, #09264f 100%) !important;
+}
+
+@media (max-width: 1200px) {
+  body.furniture-page #services .services-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+  body.furniture-page .furn-catalog-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 900px) {
+  body.furniture-page #services .services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 700px) {
+  body.furniture-page #services .services-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 13px !important;
+  }
+  body.furniture-page #services .card-body {
+    padding: 18px !important;
+  }
+  body.furniture-page #services .card h3 {
+    min-height: 0;
+  }
+  body.furniture-page .furn-catalog-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 14px !important;
+  }
+  body.furniture-page .furn-catalog-card-content {
+    grid-template-columns: 36px minmax(0, 1fr) 32px !important;
+    min-height: 76px !important;
+    gap: 9px !important;
+    padding: 11px 12px !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.furniture-page #services .card,
+  body.furniture-page #services .card-icon,
+  body.furniture-page #services .card a.furn-btn-order {
+    transition: none !important;
+  }
+}

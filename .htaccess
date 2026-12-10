@@ -1,0 +1,9 @@
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^perezed-chek-list/?$ https://master-irkutsk.ru/pereezd-chek-list.html [R=301,L,NC]
+RewriteRule ^zamena-provodki\.html$ /montazh-elektroprovodki.html [R=301,L,NC]
+RewriteRule ^ustanovka-lyustry\.html$ /montazh-svetilnikov.html [R=301,L,NC]
+RewriteRule ^zamena-smesitelya\.html$ /ustanovka-smesitelya.html [R=301,L,NC]
+</IfModule>
+php_value log_errors 1
+php_value error_log /home/ataman1550/domains/master-irkutsk.ru/php_errors.log
