@@ -1,0 +1,468 @@
+
+/* МАСТЕР+ — премиальный дизайн страницы «Установка сантехники» */
+body.install-page {
+  background:linear-gradient(180deg,#f7faff 0%,#eef5fc 54%,#f8fbff 100%) !important;
+  color:#123255;
+}
+body.install-page #main-content { background:transparent !important; }
+.install-page .breadcrumbs { margin:12px 0 16px; }
+.install-page .ip-hero {
+  display:grid; grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);
+  min-height:360px; margin:16px 0 7px; overflow:hidden;
+  border-radius:22px; background:#062b59;
+  box-shadow:0 16px 36px rgba(8,45,91,.15);
+}
+.install-page .ip-hero__copy {
+  display:flex; flex-direction:column; justify-content:center;
+  padding:clamp(25px,3vw,40px); color:#fff;
+  background:linear-gradient(125deg,#062957 0%,#07458c 100%);
+}
+.install-page .ip-hero__eyebrow {
+  display:flex; align-items:center; gap:9px; margin:0 0 12px;
+  color:#d5e9ff; font:800 .72rem/1.2 Manrope,Arial,sans-serif; letter-spacing:.09em;
+}
+.install-page .ip-hero__eyebrow span {
+  width:9px; height:9px; border-radius:50%; background:#ff922b;
+  box-shadow:0 0 0 5px rgba(255,146,43,.13);
+}
+.install-page .ip-hero h1 {
+  margin:0; color:#fff !important;
+  font:900 clamp(2rem,3.2vw,3rem)/1.08 Manrope,Arial,sans-serif;
+  letter-spacing:-.045em;
+}
+.install-page .ip-hero h1 em { color:#ff982e !important; font-style:normal; }
+.install-page .ip-hero__tagline {
+  margin:10px 0 9px; color:#ff982e;
+  font:800 clamp(1.15rem,1.8vw,1.55rem)/1.25 Manrope,Arial,sans-serif;
+}
+.install-page .ip-hero__description {
+  max-width:570px; margin:0; color:rgba(255,255,255,.92);
+  font:500 .96rem/1.55 Manrope,Arial,sans-serif;
+}
+.install-page .ip-hero__pills {
+  display:flex; flex-wrap:wrap; gap:8px; margin:17px 0 18px;
+}
+.install-page .ip-hero__pills span {
+  display:inline-flex; align-items:center; gap:7px; padding:8px 10px;
+  border:1px solid rgba(255,255,255,.2); border-radius:99px;
+  color:#fff; background:rgba(255,255,255,.11);
+  font:700 .72rem/1.2 Manrope,Arial,sans-serif; white-space:nowrap;
+}
+.install-page .ip-hero__pills .ui-icon { color:#ff9a32; font-size:1rem; }
+.install-page .ip-hero__actions { display:flex; flex-wrap:wrap; gap:12px; }
+.install-page .ip-button {
+  display:inline-flex; min-height:48px; align-items:center; justify-content:center;
+  gap:9px; padding:11px 18px; border:1px solid transparent; border-radius:13px;
+  font:800 .9rem/1.2 Manrope,Arial,sans-serif; text-decoration:none !important;
+  transition:transform .18s,box-shadow .18s;
+}
+.install-page .ip-button:hover { transform:translateY(-2px); }
+.install-page .ip-button--orange {
+  color:#fff !important; background:linear-gradient(135deg,#ff941a,#f36d08);
+  box-shadow:0 7px 16px rgba(243,108,8,.2);
+}
+.install-page .ip-button--light { color:#075bb9 !important; background:#fff; }
+.install-page .ip-hero__photo { min-width:0; min-height:360px; overflow:hidden; background:#dbe5ed; }
+.install-page .ip-hero__photo img {
+  display:block; width:100%; height:100%; min-height:360px;
+  object-fit:cover; object-position:57% center;
+}
+.install-page .ip-photo-note {
+  margin:6px 4px 18px; color:#7a8796;
+  font:400 .72rem/1.4 Manrope,Arial,sans-serif; text-align:right;
+}
+.install-page .ip-catalog { margin:0 0 18px; scroll-margin-top:100px; }
+.install-page .ip-section-heading { margin:0 0 15px; }
+.install-page .ip-section-kicker {
+  display:flex; align-items:center; gap:9px; margin:0 0 6px;
+  color:#2b75c4; font:800 .72rem/1.2 Manrope,Arial,sans-serif; letter-spacing:.11em;
+}
+.install-page .ip-section-kicker:before {
+  content:""; width:24px; height:3px; border-radius:5px; background:#ff8a1b;
+}
+.install-page .ip-section-heading h2 {
+  margin:0; color:#0a2e57;
+  font:900 clamp(1.5rem,2.4vw,2.15rem)/1.2 Manrope,Arial,sans-serif; letter-spacing:-.035em;
+}
+.install-page .ip-section-intro {
+  margin:7px 0 0; color:#65758a; font:500 .9rem/1.5 Manrope,Arial,sans-serif;
+}
+.install-page .ip-card-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:15px; }
+.install-page .ip-card {
+  display:flex; min-width:0; flex-direction:column; overflow:hidden;
+  border:1px solid #dce8f4; border-radius:17px; color:inherit; background:#fff;
+  box-shadow:0 6px 18px rgba(10,48,90,.07); text-decoration:none !important;
+  transition:transform .18s,box-shadow .18s;
+}
+.install-page .ip-card:hover { transform:translateY(-3px); box-shadow:0 12px 25px rgba(10,48,90,.12); }
+.install-page .ip-card > img {
+  display:block; width:100%; aspect-ratio:2.2/1;
+  object-fit:cover; object-position:center; background:#e8eff7;
+}
+.install-page .ip-card__body { display:flex; flex:1; flex-direction:column; padding:10px 13px 12px; }
+.install-page .ip-card__body strong {
+  margin:0 0 4px; color:#102f57; font:800 .98rem/1.25 Manrope,Arial,sans-serif;
+}
+.install-page .ip-card__body small {
+  min-height:36px; color:#65758a; font:500 .78rem/1.35 Manrope,Arial,sans-serif;
+}
+.install-page .ip-card__bottom {
+  display:flex; align-items:center; justify-content:space-between; gap:8px; margin-top:8px;
+}
+.install-page .ip-card__bottom b {
+  display:inline-flex; align-items:center; min-height:29px; padding:4px 9px;
+  border-radius:9px; color:#f0780a; background:#fff1df;
+  font:900 .96rem/1.1 Manrope,Arial,sans-serif; white-space:nowrap;
+}
+.install-page .ip-card__bottom .ui-icon {
+  display:grid; width:32px; height:32px; place-items:center;
+  border-radius:10px; color:#0871d7; background:#e8f3ff; font-size:1.2rem;
+}
+.install-page .ip-pricing-contact {
+  display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  align-items:stretch; gap:18px; margin:14px 0 16px;
+}
+.install-page .ip-pricing {
+  min-width:0; margin:0 !important; padding:20px 20px 18px !important;
+  border:1px solid #dce8f4 !important; border-radius:18px !important;
+  background:#fff !important; box-shadow:0 7px 20px rgba(10,48,90,.07) !important;
+}
+.install-page .ip-pricing .text-center { text-align:left !important; }
+.install-page .ip-pricing .section-sub {
+  margin:0 0 5px; color:#718096; font-size:.72rem; line-height:1.45;
+}
+.install-page .ip-pricing .section-title {
+  margin:0 0 10px !important; color:#102f57 !important;
+  font:900 1.18rem/1.25 Manrope,Arial,sans-serif !important;
+}
+.install-page .ip-pricing .table-wrap {
+  width:100%; overflow:hidden; border:0; border-radius:10px;
+}
+.install-page .ip-pricing table { width:100%; border-collapse:collapse; }
+.install-page .ip-pricing th {
+  padding:9px 8px; color:#fff; background:#0b3f7b; font-size:.78rem; text-align:left;
+}
+.install-page .ip-pricing td {
+  padding:8px; border-bottom:1px solid #e8eef5; color:#213c5c;
+  font-size:.82rem; line-height:1.35;
+}
+.install-page .ip-pricing tr:last-child td { border-bottom:0; }
+.install-page .ip-pricing td:last-child {
+  color:#f0780a; font-weight:900; text-align:right; white-space:nowrap;
+}
+.install-page .ip-pricing .btn { margin-top:13px; }
+.install-page .ip-cta {
+  min-width:0; display:block !important; margin:0 !important; padding:22px 24px !important;
+  border:0 !important; border-radius:18px !important;
+  background:linear-gradient(120deg,#062957,#0b4b96) !important;
+  box-shadow:0 8px 22px rgba(7,48,97,.14) !important;
+}
+.install-page .ip-cta__intro { margin:0 0 14px; }
+.install-page .ip-cta h2 {
+  margin:0 0 7px !important; color:#fff !important;
+  font:900 1.25rem/1.25 Manrope,Arial,sans-serif !important;
+}
+.install-page .ip-cta__intro p {
+  margin:0 !important; color:rgba(255,255,255,.87) !important;
+  font:500 .86rem/1.45 Manrope,Arial,sans-serif !important;
+}
+.install-page .ip-cta .form-card {
+  width:100%; max-width:none; padding:15px !important; border:0 !important;
+  border-radius:13px !important; background:#fff !important; box-shadow:none !important;
+}
+.install-page .ip-cta .form-card h3 {
+  margin:0 0 10px; color:#102f57; font:800 .95rem Manrope,Arial,sans-serif;
+}
+.install-page .ip-cta .form-card form {
+  display:grid; grid-template-columns:1fr 1fr; gap:9px;
+}
+.install-page .ip-cta .form-card .fg { min-width:0; margin:0 !important; }
+.install-page .ip-cta .form-card .fg label {
+  display:block; margin:0 0 4px; color:#47617d; font:700 .72rem Manrope,Arial,sans-serif;
+}
+.install-page .ip-cta .form-card input[type="text"],
+.install-page .ip-cta .form-card input[type="tel"] {
+  box-sizing:border-box; width:100%; min-width:0; min-height:42px; padding:9px 11px;
+  border:1px solid #d7e3ef; border-radius:9px; color:#173451; background:#fff;
+  font:500 .84rem Manrope,Arial,sans-serif;
+}
+.install-page .ip-cta .form-card .hp-field { display:none !important; }
+.install-page .ip-cta .form-card .consent {
+  grid-column:1/-1; display:flex; gap:8px; align-items:flex-start;
+  margin:0 !important; color:#425a75 !important; font-size:.72rem; line-height:1.4;
+}
+.install-page .ip-cta .form-card .consent input { flex:0 0 auto; margin:2px 0 0; }
+.install-page .ip-cta .form-card .consent a,
+.install-page .ip-cta .form-card .note a { color:#075bb9 !important; text-decoration:underline; }
+.install-page .ip-cta .form-card .submit {
+  grid-column:1/-1; width:100%; min-height:45px; margin:0; border:0; border-radius:10px;
+  color:#fff !important; background:linear-gradient(135deg,#ff941a,#f36d08) !important;
+  font-weight:900;
+}
+.install-page .ip-cta .form-card .note {
+  grid-column:1/-1; margin:0; color:#74849a !important; font-size:.67rem !important; line-height:1.35;
+}
+.install-page .ip-trust {
+  display:grid; grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:10px; margin:0 0 26px;
+}
+.install-page .ip-trust > div {
+  display:flex; min-width:0; align-items:center; gap:10px; padding:12px;
+  border:1px solid #e4edf7; border-radius:14px; background:rgba(255,255,255,.85);
+  box-shadow:0 5px 15px rgba(10,48,90,.04);
+}
+.install-page .ip-trust__icon {
+  display:grid; width:39px; height:39px; flex:0 0 39px; place-items:center;
+  border-radius:11px; color:#f0780a; background:#fff2e1; font-size:1.25rem;
+}
+.install-page .ip-trust b { display:block; color:#14375f; font:800 .82rem/1.2 Manrope,Arial,sans-serif; }
+.install-page .ip-trust small { display:block; margin-top:3px; color:#708096; font:500 .7rem/1.3 Manrope,Arial,sans-serif; }
+.install-page .ip-content-section { margin:24px 0; }
+.install-page .ip-content-section .section-title { color:#0a2e57; }
+.install-page .ip-content-section .card,
+.install-page .ip-content-section .related-card {
+  border-color:#e1eaf4;
+}
+@media (max-width:1050px) {
+  .install-page .ip-hero { grid-template-columns:minmax(0,1fr) minmax(300px,.8fr); }
+  .install-page .ip-hero__copy { padding:26px 23px; }
+  .install-page .ip-card-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .install-page .ip-trust { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media (max-width:700px) {
+  .install-page .breadcrumbs { margin:10px 0 12px; font-size:.76rem; }
+  .install-page .ip-hero { display:flex; flex-direction:column; margin:12px 0 6px; border-radius:18px; }
+  .install-page .ip-hero__copy { padding:23px 19px 20px; }
+  .install-page .ip-hero__eyebrow { margin-bottom:9px; font-size:.64rem; }
+  .install-page .ip-hero h1 { font-size:clamp(1.8rem,8vw,2.35rem); }
+  .install-page .ip-hero__tagline { margin:9px 0; font-size:1.12rem; }
+  .install-page .ip-hero__description { font-size:.88rem; line-height:1.5; }
+  .install-page .ip-hero__pills { gap:6px; margin:14px 0 16px; }
+  .install-page .ip-hero__pills span { padding:7px 8px; font-size:.66rem; }
+  .install-page .ip-hero__actions { display:grid; grid-template-columns:1fr; gap:8px; }
+  .install-page .ip-button { width:100%; min-height:44px; }
+  .install-page .ip-hero__photo { min-height:0; height:auto; }
+  .install-page .ip-hero__photo img { min-height:0; height:auto; aspect-ratio:16/10; object-position:58% center; }
+  .install-page .ip-photo-note { margin:7px 2px 16px; text-align:left; font-size:.67rem; }
+  .install-page .ip-section-heading { margin-bottom:12px; }
+  .install-page .ip-section-heading h2 { font-size:1.35rem; }
+  .install-page .ip-card-grid { grid-template-columns:1fr; gap:12px; }
+  .install-page .ip-card { display:grid; grid-template-columns:42% minmax(0,1fr); align-items:stretch; border-radius:15px; }
+  .install-page .ip-card > img { height:100%; min-height:130px; aspect-ratio:auto; object-fit:cover; }
+  .install-page .ip-card__body { padding:10px 11px; }
+  .install-page .ip-card__body strong { font-size:.9rem; }
+  .install-page .ip-card__body small { min-height:0; font-size:.73rem; }
+  .install-page .ip-card__bottom { margin-top:8px; }
+  .install-page .ip-card__bottom b { font-size:.85rem; }
+  .install-page .ip-card__bottom .ui-icon { width:28px; height:28px; }
+  .install-page .ip-pricing-contact { grid-template-columns:1fr; gap:12px; margin:14px 0; }
+  .install-page .ip-pricing { padding:16px 13px !important; border-radius:16px !important; }
+  .install-page .ip-pricing .section-title { font-size:1.05rem !important; }
+  .install-page .ip-pricing td { padding:8px 5px; font-size:.76rem; }
+  .install-page .ip-pricing th { padding:8px 5px; font-size:.72rem; }
+  .install-page .ip-pricing td:last-child { padding-left:3px; }
+  .install-page .ip-cta { padding:19px 15px !important; border-radius:16px !important; }
+  .install-page .ip-cta h2 { font-size:1.12rem !important; }
+  .install-page .ip-cta .form-card { padding:12px !important; }
+  .install-page .ip-cta .form-card form { grid-template-columns:1fr; }
+  .install-page .ip-cta .form-card .consent,
+  .install-page .ip-cta .form-card .submit,
+  .install-page .ip-cta .form-card .note { grid-column:1; }
+  .install-page .ip-trust { grid-template-columns:1fr 1fr; gap:8px; margin-bottom:22px; }
+  .install-page .ip-trust > div { gap:8px; padding:9px; }
+  .install-page .ip-trust__icon { width:32px; height:32px; flex-basis:32px; font-size:1rem; }
+  .install-page .ip-trust b { font-size:.72rem; }
+  .install-page .ip-trust small { font-size:.64rem; }
+}
+@media(max-width:380px) {
+  .install-page .ip-trust { grid-template-columns:1fr; }
+  .install-page .ip-pricing td { font-size:.72rem; }
+}
+
+/* FORM + HERO PHOTO HOTFIX: stable full-width intro and balanced callback form */
+body.install-page .ip-hero__photo img {
+  object-position:60% center !important;
+}
+body.install-page #form.ip-cta {
+  display:flex !important;
+  flex-direction:column !important;
+  align-items:stretch !important;
+  justify-content:center !important;
+  gap:16px !important;
+  width:100% !important;
+  min-width:0 !important;
+  min-height:100% !important;
+  box-sizing:border-box !important;
+  padding:clamp(20px,2.2vw,30px) !important;
+  overflow:hidden !important;
+}
+body.install-page #form.ip-cta .ip-cta__intro {
+  display:block !important;
+  width:100% !important;
+  max-width:none !important;
+  min-width:0 !important;
+  margin:0 !important;
+  flex:0 0 auto !important;
+}
+body.install-page #form.ip-cta .ip-cta__intro h2 {
+  display:block !important;
+  width:100% !important;
+  max-width:none !important;
+  margin:0 0 8px !important;
+  color:#fff !important;
+  font:900 clamp(1.28rem,1.8vw,1.55rem)/1.2 Manrope,Arial,sans-serif !important;
+  letter-spacing:-.025em !important;
+  white-space:normal !important;
+  word-break:normal !important;
+  overflow-wrap:normal !important;
+  text-wrap:balance;
+}
+body.install-page #form.ip-cta .ip-cta__intro p {
+  display:block !important;
+  width:100% !important;
+  max-width:none !important;
+  margin:0 !important;
+  color:rgba(255,255,255,.9) !important;
+  font:500 .9rem/1.48 Manrope,Arial,sans-serif !important;
+  white-space:normal !important;
+  word-break:normal !important;
+  overflow-wrap:normal !important;
+}
+body.install-page #form.ip-cta > .form-card {
+  display:block !important;
+  width:100% !important;
+  max-width:none !important;
+  min-width:0 !important;
+  margin:0 !important;
+  padding:17px !important;
+  flex:0 0 auto !important;
+  box-sizing:border-box !important;
+  border:0 !important;
+  border-radius:14px !important;
+  background:#fff !important;
+  box-shadow:0 8px 18px rgba(0,22,55,.12) !important;
+}
+body.install-page #form.ip-cta > .form-card h3 {
+  display:block !important;
+  margin:0 0 11px !important;
+  color:#163b64 !important;
+  font:800 1rem/1.25 Manrope,Arial,sans-serif !important;
+}
+body.install-page #form.ip-cta > .form-card form {
+  display:grid !important;
+  grid-template-columns:repeat(2,minmax(0,1fr)) !important;
+  align-items:start !important;
+  gap:11px 12px !important;
+  width:100% !important;
+  min-width:0 !important;
+  margin:0 !important;
+}
+body.install-page #form.ip-cta > .form-card form .fg {
+  display:block !important;
+  width:100% !important;
+  min-width:0 !important;
+  margin:0 !important;
+}
+body.install-page #form.ip-cta > .form-card form .fg label {
+  display:block !important;
+  margin:0 0 5px !important;
+  color:#49627c !important;
+  font:700 .72rem/1.25 Manrope,Arial,sans-serif !important;
+}
+body.install-page #form.ip-cta > .form-card form input[type="text"],
+body.install-page #form.ip-cta > .form-card form input[type="tel"] {
+  display:block !important;
+  width:100% !important;
+  min-width:0 !important;
+  min-height:46px !important;
+  box-sizing:border-box !important;
+  padding:10px 12px !important;
+  border:1px solid #d5e1ee !important;
+  border-radius:10px !important;
+  background:#fbfdff !important;
+  color:#173451 !important;
+  font:500 .88rem/1.3 Manrope,Arial,sans-serif !important;
+}
+body.install-page #form.ip-cta > .form-card form .hp-field {
+  display:none !important;
+}
+body.install-page #form.ip-cta > .form-card form .consent,
+body.install-page #form.ip-cta > .form-card form .submit,
+body.install-page #form.ip-cta > .form-card form .note {
+  grid-column:1 / -1 !important;
+  width:100% !important;
+  min-width:0 !important;
+}
+body.install-page #form.ip-cta > .form-card form .consent {
+  display:flex !important;
+  align-items:flex-start !important;
+  gap:8px !important;
+  margin:1px 0 0 !important;
+  color:#425a75 !important;
+  font:500 .74rem/1.45 Manrope,Arial,sans-serif !important;
+}
+body.install-page #form.ip-cta > .form-card form .consent input {
+  flex:0 0 auto !important;
+  width:16px !important;
+  height:16px !important;
+  margin:1px 0 0 !important;
+}
+body.install-page #form.ip-cta > .form-card form .consent a,
+body.install-page #form.ip-cta > .form-card form .note a {
+  color:#075bb9 !important;
+  text-decoration:underline !important;
+}
+body.install-page #form.ip-cta > .form-card form .submit {
+  display:flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  min-height:48px !important;
+  margin:0 !important;
+  padding:11px 16px !important;
+  border:0 !important;
+  border-radius:10px !important;
+  color:#fff !important;
+  background:linear-gradient(135deg,#ff941a,#f36d08) !important;
+  font:900 .93rem/1.2 Manrope,Arial,sans-serif !important;
+}
+body.install-page #form.ip-cta > .form-card form .note {
+  display:block !important;
+  margin:0 !important;
+  color:#78889b !important;
+  font:500 .68rem/1.4 Manrope,Arial,sans-serif !important;
+}
+@media (max-width:850px) {
+  body.install-page .ip-pricing-contact {
+    grid-template-columns:minmax(0,1fr) !important;
+  }
+  body.install-page #form.ip-cta {
+    min-height:0 !important;
+  }
+}
+@media (max-width:700px) {
+  body.install-page .ip-hero__photo img {
+    object-position:60% center !important;
+    aspect-ratio:16/10 !important;
+  }
+  body.install-page #form.ip-cta {
+    gap:13px !important;
+    padding:19px 15px !important;
+  }
+  body.install-page #form.ip-cta .ip-cta__intro h2 {
+    font-size:1.25rem !important;
+    line-height:1.22 !important;
+  }
+  body.install-page #form.ip-cta > .form-card {
+    padding:14px !important;
+  }
+  body.install-page #form.ip-cta > .form-card form {
+    grid-template-columns:minmax(0,1fr) !important;
+    gap:10px !important;
+  }
+  body.install-page #form.ip-cta > .form-card form .consent,
+  body.install-page #form.ip-cta > .form-card form .submit,
+  body.install-page #form.ip-cta > .form-card form .note {
+    grid-column:1 !important;
+  }
+}
+

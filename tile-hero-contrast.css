@@ -1,0 +1,26 @@
+
+  .tile-hero {
+    background: radial-gradient(900px 420px at 12% 100%, rgba(255, 107, 53, 0.30), transparent 65%),
+                linear-gradient(160deg, #262A2F 0%, #1B1E23 60%, #17191D 100%) !important;
+  }
+  .tile-hero h1 {
+    line-height: 1.25 !important;
+    letter-spacing: -0.02em !important;
+    margin-bottom: 20px !important;
+    font-size: clamp(2rem, 4vw, 2.5rem) !important;
+    text-wrap: balance;
+  }
+  .tile-hero h1 em {
+    display: inline;
+    margin: 0;
+    color: #ff6b35;
+    font-style: normal;
+  }
+  .tile-hero p {
+    font-size: 0.95rem !important;
+    line-height: 1.6 !important;
+    margin-bottom: 28px !important;
+    color: rgba(255, 255, 255, 0.85) !important;
+  }
+  .form-card .note { color: var(--muted) !important; font-size: 0.75rem !important; }
+  .form-card .note a { color: var(--accent) !important; text-decoration: underline; }

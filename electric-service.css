@@ -1,0 +1,78 @@
+
+body.electric-premium-page{background:#f2f7fd!important;overflow-x:hidden}
+.electric-page main.container{max-width:1180px;padding-top:18px;padding-bottom:70px}
+.electric-page .breadcrumbs{margin:0 0 18px;font-size:.88rem}
+.electric-hero{display:grid;grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);overflow:hidden;border-radius:24px;background:#06366f;box-shadow:0 18px 42px rgba(8,52,101,.14);margin:0 0 12px;min-height:360px}
+.electric-hero-copy{padding:34px;color:#fff!important;background:linear-gradient(135deg,#062b59,#0752a2);display:flex;flex-direction:column;justify-content:center;min-width:0}
+.electric-eyebrow{display:flex;align-items:center;gap:9px;color:#d9eaff!important;font-size:.76rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;margin-bottom:12px}
+.electric-eyebrow:before{content:"";width:9px;height:9px;border-radius:50%;background:#ff8a00;box-shadow:0 0 0 5px rgba(255,138,0,.13);flex:0 0 9px}
+.electric-hero h1{font-size:clamp(2.2rem,4vw,3.35rem)!important;line-height:1.04!important;letter-spacing:-.045em!important;color:#fff!important;font-weight:900!important;margin:0 0 12px!important;text-wrap:balance}
+.electric-hero h1 em{display:block;color:#ff941f!important;font-style:normal}
+.electric-hero-lead{font-size:1.05rem!important;font-weight:900!important;line-height:1.35!important;color:#ff9a27!important;margin:0 0 10px!important}
+.electric-hero-text{font-size:.95rem!important;line-height:1.56!important;color:rgba(255,255,255,.92)!important;margin:0 0 15px!important;max-width:590px}
+.electric-points{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 17px}
+.electric-point{display:inline-flex;align-items:center;gap:7px;padding:8px 11px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.11);border-radius:999px;color:#fff!important;font-size:.73rem;font-weight:800;white-space:normal}
+.electric-point .ui-icon{color:#ff9a27;font-size:1rem}
+.electric-hero-actions{display:flex;gap:11px;flex-wrap:wrap}
+.electric-hero-actions a{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 18px;border-radius:14px;text-decoration:none!important;font-weight:900}
+.electric-call{background:linear-gradient(100deg,#ff9415,#ff7100)!important;color:#fff!important;box-shadow:0 9px 20px rgba(255,124,0,.22)}
+.electric-request{background:#fff!important;color:#0752a2!important}
+.electric-hero-photo{position:relative;min-width:0;min-height:360px;background:#dce7f1}
+.electric-hero-photo img{width:100%;height:100%;min-height:360px;display:block;object-fit:cover;object-position:center}
+.electric-photo-caption{font-size:.72rem;color:#718197;text-align:right;margin:8px 2px 23px}
+.electric-section{margin:0 0 26px}
+.electric-section-head{margin:0 0 16px}
+.electric-kicker{display:flex;align-items:center;gap:9px;color:#1764ac;text-transform:uppercase;letter-spacing:.09em;font-size:.76rem;font-weight:900;margin:0 0 6px}
+.electric-kicker:before{content:"";width:22px;height:3px;background:#ff8a00;border-radius:2px}
+.electric-section-head h2{color:#102f57!important;font-size:clamp(1.7rem,3vw,2.35rem)!important;line-height:1.13!important;letter-spacing:-.035em!important;margin:0 0 7px!important;font-weight:900!important}
+.electric-section-head p{margin:0;color:#62748a;line-height:1.55;font-size:.96rem}
+.electric-service-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.electric-service-card{overflow:hidden;min-width:0;background:#fff;border:1px solid #e3edf7;border-radius:18px;box-shadow:0 8px 22px rgba(14,56,100,.08);display:flex;flex-direction:column;transition:transform .18s ease,box-shadow .18s ease}
+.electric-service-card:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(14,56,100,.13)}
+.electric-service-card img{width:100%;height:155px;display:block;object-fit:cover;background:#e8eff6}
+.electric-card-body{padding:13px 14px 14px;display:flex;flex-direction:column;gap:7px;flex:1;min-width:0}
+.electric-card-body h3{margin:0!important;color:#12345d!important;font-size:1rem!important;line-height:1.25!important;font-weight:900!important}
+.electric-card-body p{margin:0!important;color:#607188!important;font-size:.84rem!important;line-height:1.42!important;flex:1}
+.electric-card-bottom{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:3px}
+.electric-price-pill{display:inline-flex;align-items:center;max-width:100%;padding:7px 10px;border-radius:999px;background:#fff1df;color:#eb6d00;font-weight:900;font-size:.88rem;white-space:nowrap}
+.electric-card-arrow{display:inline-flex;flex:0 0 32px;width:32px;height:32px;align-items:center;justify-content:center;border-radius:50%;background:#e8f3ff;color:#0870d1;font-size:1.1rem}
+.electric-pricing-form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:stretch;margin:0 0 22px}
+.electric-price-panel{background:#fff;border:1px solid #e4edf7;border-radius:22px;padding:22px 22px 18px;box-shadow:0 8px 26px rgba(14,56,100,.07);min-width:0}
+.electric-price-panel h2{font-size:1.45rem!important;color:#11345d!important;letter-spacing:-.025em;line-height:1.2;margin:0 0 15px!important;font-weight:900!important}
+.electric-price-note{color:#6e8298;font-size:.76rem;font-weight:800;line-height:1.45;text-transform:uppercase;letter-spacing:.045em;margin:0 0 10px}
+.electric-price-table{width:100%;border-collapse:separate;border-spacing:0;border:1px solid #dfe9f3;border-radius:13px;overflow:hidden;font-size:.88rem}
+.electric-price-table th{background:#083d79;color:#fff;padding:11px 12px;text-align:left;font-size:.76rem;letter-spacing:.045em;text-transform:uppercase}
+.electric-price-table th:last-child,.electric-price-table td:last-child{text-align:right;white-space:nowrap}
+.electric-price-table td{padding:10px 12px;color:#455b72;border-bottom:1px solid #e7eef5;line-height:1.35}
+.electric-price-table tbody tr:nth-child(even){background:#f3f8fd}
+.electric-price-table tbody tr:last-child td{border-bottom:0}
+.electric-price-table td:last-child{font-weight:900;color:#0758ad}
+.electric-price-foot{font-size:.78rem;color:#718197;line-height:1.5;margin:12px 0 0}
+.electric-price-link{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin-top:14px;padding:10px 15px;border:1px solid #cbdced;border-radius:12px;color:#0752a2;text-decoration:none!important;font-weight:800}
+.electric-form-panel{background:linear-gradient(135deg,#062b59,#0752a2);border-radius:22px;padding:22px;color:#fff;display:grid;grid-template-columns:minmax(0,.84fr) minmax(0,1.16fr);gap:18px;align-items:center;min-width:0;box-shadow:0 12px 28px rgba(5,55,111,.16)}
+.electric-form-copy{min-width:0}
+.electric-form-copy h2{font-size:clamp(1.35rem,2.2vw,1.85rem)!important;line-height:1.15!important;letter-spacing:-.03em;color:#fff!important;margin:0 0 9px!important;font-weight:900!important;overflow-wrap:normal;word-break:normal}
+.electric-form-copy p{margin:0 0 10px;color:rgba(255,255,255,.86)!important;line-height:1.5;font-size:.9rem}
+.electric-form-copy ul{margin:8px 0 0;padding-left:17px;color:rgba(255,255,255,.88);font-size:.8rem;line-height:1.55}
+.electric-form-card{background:#fff;color:#17385d;border-radius:17px;padding:17px;min-width:0;box-shadow:0 8px 22px rgba(0,0,0,.11)}
+.electric-form-card h3{margin:0 0 12px!important;color:#153a64!important;font-size:1.1rem!important;font-weight:900!important}
+.electric-form-card form{display:grid;gap:10px;min-width:0}
+.electric-form-card .fg{display:grid;gap:5px;min-width:0}
+.electric-form-card .fg label{font-size:.72rem;font-weight:800;color:#52677d}
+.electric-form-card .fg input{width:100%;min-width:0;box-sizing:border-box;border:1px solid #d7e2ee;border-radius:10px;padding:12px;font:inherit;color:#153a64;background:#fbfdff;outline:none}
+.electric-form-card .fg input:focus{border-color:#2686da;box-shadow:0 0 0 3px rgba(38,134,218,.12)}
+.electric-form-card .consent{display:flex;align-items:flex-start;gap:8px;color:#62748a;font-size:.73rem;line-height:1.4}
+.electric-form-card .consent input{margin:2px 0 0;flex:0 0 auto}
+.electric-form-card .consent a,.electric-form-card .note a{color:#086bc4!important;text-decoration:underline}
+.electric-form-card button.submit{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;border:0;border-radius:11px;padding:13px 16px;background:linear-gradient(100deg,#ff9415,#ff7000)!important;color:#fff!important;font:inherit;font-weight:900;cursor:pointer;box-shadow:0 7px 16px rgba(255,124,0,.18)}
+.electric-form-card .note{font-size:.68rem!important;color:#8291a2!important;line-height:1.4;text-align:center;margin:0}
+.electric-benefits{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 30px}
+.electric-benefit{display:flex;align-items:center;gap:11px;padding:13px 14px;border:1px solid #e4edf7;background:#fff;border-radius:16px;box-shadow:0 6px 18px rgba(14,56,100,.055);min-width:0}
+.electric-benefit-icon{display:flex;align-items:center;justify-content:center;flex:0 0 40px;width:40px;height:40px;border-radius:13px;background:#fff2e4;color:#ef7900;font-size:1.2rem}
+.electric-benefit strong{display:block;color:#173a63;font-size:.86rem;line-height:1.25}
+.electric-benefit span{display:block;color:#718197;font-size:.75rem;line-height:1.35;margin-top:2px}
+.electric-page .section:not(.related-section){background:#fff;border:1px solid #e5edf6;border-radius:20px;padding:24px;margin:0 0 20px;box-shadow:0 6px 20px rgba(14,56,100,.045)}
+.electric-page .section-title{color:#15385f!important}.electric-page .section-sub{color:#1764ac!important}.electric-page .related-section{margin-top:24px}
+@media(max-width:1050px){.electric-hero{grid-template-columns:1fr 1fr}.electric-hero-copy{padding:28px 24px}.electric-service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.electric-benefits{grid-template-columns:repeat(2,minmax(0,1fr))}.electric-form-panel{grid-template-columns:1fr}}
+@media(max-width:700px){.electric-page main.container{padding-top:12px;padding-bottom:45px}.electric-hero{grid-template-columns:1fr;border-radius:19px;margin-bottom:10px}.electric-hero-copy{padding:24px 21px 22px}.electric-hero h1{font-size:clamp(2rem,8vw,2.6rem)!important}.electric-hero-lead{font-size:1rem!important}.electric-hero-text{font-size:.9rem!important;margin-bottom:13px!important}.electric-points{gap:6px;margin-bottom:15px}.electric-point{font-size:.68rem;padding:7px 9px}.electric-hero-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px}.electric-hero-actions a{padding:12px 8px;font-size:.82rem}.electric-hero-photo,.electric-hero-photo img{min-height:225px;height:225px}.electric-photo-caption{margin-bottom:20px}.electric-service-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.electric-service-card{border-radius:15px}.electric-service-card img{height:112px}.electric-card-body{padding:10px;gap:6px}.electric-card-body h3{font-size:.9rem!important}.electric-card-body p{font-size:.76rem!important}.electric-price-pill{font-size:.76rem;padding:6px 8px}.electric-card-arrow{width:28px;height:28px;flex-basis:28px}.electric-pricing-form{grid-template-columns:1fr;gap:13px}.electric-price-panel{padding:17px 14px}.electric-price-table{font-size:.77rem}.electric-price-table th,.electric-price-table td{padding:9px 8px}.electric-form-panel{padding:17px;gap:14px}.electric-form-copy h2{font-size:1.45rem!important}.electric-form-card{padding:14px}.electric-benefits{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.electric-benefit{padding:10px;gap:8px}.electric-benefit-icon{width:34px;height:34px;flex-basis:34px;font-size:1rem}.electric-benefit strong{font-size:.77rem}.electric-benefit span{font-size:.68rem}.electric-page .section:not(.related-section){padding:17px 14px;border-radius:16px}}
+@media(max-width:420px){.electric-service-grid{grid-template-columns:1fr}.electric-service-card{display:grid;grid-template-columns:118px minmax(0,1fr);align-items:stretch}.electric-service-card img{height:100%;min-height:132px}.electric-card-body{padding:10px 11px}.electric-hero-actions{grid-template-columns:1fr}.electric-price-table{font-size:.72rem}.electric-benefit{align-items:flex-start}}
